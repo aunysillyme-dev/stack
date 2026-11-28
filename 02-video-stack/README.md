@@ -11,7 +11,7 @@
 
 ### Source snapshot
 
-Captured on November 18, 2026. The JSON files are committed snapshots. Reading and validating the collection works offline.
+Captured on November 18, 2026. The JSON files are committed snapshots. Reading and validating the collection works offline. The core tools list also includes later verified additions, including v2 on November 28, 2026.
 
 | Input | SHA-256 |
 | --- | --- |

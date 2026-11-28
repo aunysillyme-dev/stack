@@ -1,10 +1,10 @@
 # Video stack: core tools and workflows
 
-Curated by @aunysillyme · Reviewed 2026-11-18
+Curated by @aunysillyme · Reviewed 2026-11-28
 
 Source: https://aunysillyme.dev/stack/video/
 
-## Core tools (13)
+## Core tools (14)
 
 - **[ChatGPT Images](https://chatgpt.com/):** GPT Image for detailed scenes, character reference sheets, infographics and thumbnails.
 - **[Grok Imagine](https://grok.com/imagine):** Cinematic and surreal images, character visuals, storyboards and short animated clips.
@@ -17,6 +17,7 @@ Source: https://aunysillyme.dev/stack/video/
 - **[Tesseract](https://github.com/mirage-hq/Tesseract):** An agent-assisted editing toolkit for cuts, editable motion graphics, 3D and shot-by-shot color work. It builds an editable .tsrct project; it is not an image-to-video generator.
 - **[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan):** Open-source image upscaling. I have used it to enlarge selected album art before preparing the final dimensions.
 - **[FFmpeg](https://ffmpeg.org/):** Open-source media toolkit for assembling, scaling, color adjustment, encoding and checking the finished file.
+- **[v2 (AgentNative)](https://github.com/agentnativeinc/v2):** Open-source version control and review for agent-edited video. Save the recipe, media and render together, compare versions in a browser, leave timecoded notes or drawings, and restore earlier versions.
 - **[ElevenLabs](https://elevenlabs.io/):** Voiceover, transcription and sound effects when a project calls for them. The workspace also exposes creative image and video routes.
 - **[Remotion](https://www.remotion.dev/):** Reference material for animation techniques and templates that can be rebuilt in HyperFrames; check the applicable license before reuse.
 
@@ -35,7 +36,7 @@ Source: https://aunysillyme.dev/stack/video/#pipeline
 7. Make the clips and graphics. Animate selected stills with any suitable image-to-video model. For diagrams, titles, screenshots or real footage, use editable motion graphics or an editor instead. Choose the model based on the shot, available controls, quality and cost.
 8. Build the edit. Place shots on a timeline, match them to the music or narration, and trim for pacing. In HyperFrames, build editable scenes and transitions; in Tesseract, cut footage and add editable layers; Firefly or CapCut can also handle an edit. Avoid a generic effect on every cut.
 9. Finish picture and sound. Correct white balance, unwanted color casts, contrast and shot-to-shot consistency while preserving intentional light and natural skin. Upscale only when needed. Mix dialogue, music and effects so the important sound stays clear.
-10. Review, revise and deliver. Watch and listen through the export. Check timing, character and anatomy, motion, text legibility, captions if requested, color, audio sync, duration and dimensions. Revise weak shots, make the needed orientation versions and thumbnail, and save the editable project, assets and final exports.
+10. Review, revise and deliver. Watch and listen through the export. Check timing, character and anatomy, motion, text legibility, captions if requested, color, audio sync, duration and dimensions. Revise weak shots, make the needed orientation versions and thumbnail, and save the editable project, assets and final exports. For projects that need versioned review, use v2 to save each rendered revision and carry timecoded notes into the next edit.
 
 ### Create a still image
 
