@@ -2,7 +2,7 @@
 
 Tools and platforms with a free tier alongside paid upgrades.
 
-Reviewed 2026-11-18 · 31 entries · Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#inventory
+Reviewed 2026-11-18 · 31 entries · Source: https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#inventory
 
 - **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**: Agent skills & DESIGN.md | Agent skill | Freemium (`freemium`): Broad UI and UX rule set for agents.
 - **[Uizze](https://uizze.com/)**: Agent skills & DESIGN.md | Agent skill | Freemium (`freemium`): Anti-slop UI design skill and tooling for coding agents; verify tier limits on site.

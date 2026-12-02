@@ -1,6 +1,5 @@
 name: New stack
 description: Suggest a new kind of stack
-labels: [new-stack]
 body:
   - type: input
     id: kind

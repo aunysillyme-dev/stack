@@ -5,7 +5,7 @@
 
 **Stack is a growing directory of AI stacks for anything people build with AI: curated tools, models and workflows as open JSON. Video and design are the first two live stacks, compute and more are coming, and anyone can propose a new stack.** Start with the video or design stack, share a workflow, or propose a new stack.
 
-[Browse the guides](https://aunysillyme.dev/stack/) · [Submit a workflow](CONTRIBUTING.md) · [Open an issue](https://github.com/aunysillyme-dev/stack/issues) · [Join a discussion](https://github.com/aunysillyme-dev/stack/discussions)
+[Browse the guides](https://aunysillyme.dev/stacks/) · [Submit a workflow](CONTRIBUTING.md) · [Open an issue](https://github.com/aunysillyme-dev/stack/issues) · [Join a discussion](https://github.com/aunysillyme-dev/stack/discussions)
 
 ![stack trailer](docs/stack-trailer.gif)
 
@@ -17,12 +17,12 @@ With: curated stacks of tools, models and workflows for any kind of AI work, kep
 
 | Stack | Start here | What’s available |
 | --- | --- | --- |
-| [01 Design](01-design-stack/) | [Read the design guide](https://aunysillyme.dev/stack/design/) | 26 core tools and 4 workflows ([plain text](01-design-stack/canonical.md) · [JSON](01-design-stack/canonical.json)), plus 291 resources ([inventory.md](01-design-stack/inventory.md) · [free/](01-design-stack/free/free.md) · [freemium/](01-design-stack/freemium/freemium.md) · [premium/](01-design-stack/premium/premium.md)) and [community/](01-design-stack/community/). |
-| [02 Video](02-video-stack/) | [Read the video guide](https://aunysillyme.dev/stack/video/) | Storyboarding, consistent characters, animation and editing ([plain text](02-video-stack/canonical.md) · [JSON](02-video-stack/canonical.json)), plus 28 I2V model entries ([inventory.md](02-video-stack/inventory.md) · [free/](02-video-stack/free/free.md) · [freemium/](02-video-stack/freemium/freemium.md) · [premium/](02-video-stack/premium/premium.md)) and [community/](02-video-stack/community/). |
+| [01 Design](01-design-stack/) | [Read the design guide](https://aunysillyme.dev/stacks/design/) | 26 core tools and 4 workflows ([plain text](01-design-stack/canonical.md) · [JSON](01-design-stack/canonical.json)), plus 291 resources ([inventory.md](01-design-stack/inventory.md) · [free/](01-design-stack/free/free.md) · [freemium/](01-design-stack/freemium/freemium.md) · [premium/](01-design-stack/premium/premium.md)) and [community/](01-design-stack/community/). |
+| [02 Video](02-video-stack/) | [Read the video guide](https://aunysillyme.dev/stacks/video/) | Storyboarding, consistent characters, animation and editing ([plain text](02-video-stack/canonical.md) · [JSON](02-video-stack/canonical.json)), plus 28 I2V model entries ([inventory.md](02-video-stack/inventory.md) · [free/](02-video-stack/free/free.md) · [freemium/](02-video-stack/freemium/freemium.md) · [premium/](02-video-stack/premium/premium.md)) and [community/](02-video-stack/community/). |
 
 ## Make a music video from stills
 
-Start with a finished track. Mark the changes in the song, plan a shot for each section and create stills that keep the character and palette consistent. Animate the selected stills, check motion and facial continuity, then cut the clips to the mastered audio. [Follow the music-video walkthrough](https://aunysillyme.dev/stack/video/#music) or [read the steps in plain text](02-video-stack/canonical.md) ([JSON](02-video-stack/canonical.json)).
+Start with a finished track. Mark the changes in the song, plan a shot for each section and create stills that keep the character and palette consistent. Animate the selected stills, check motion and facial continuity, then cut the clips to the mastered audio. [Follow the music-video walkthrough](https://aunysillyme.dev/stacks/video/#music) or [read the steps in plain text](02-video-stack/canonical.md) ([JSON](02-video-stack/canonical.json)).
 
 ## Use the collection as data
 
@@ -38,19 +38,19 @@ A maintainer can select a merged workflow for the separately published website g
 
 ### What are the best AI tools for video generation?
 
-[video/inventory.json](video/inventory.json) records dated model and platform entries with access routes, costs and evaluation status. [video/canonical.json](video/canonical.json) shows which of them Auny uses and in what order.
+[02-video-stack/inventory.json](02-video-stack/inventory.json) records dated model and platform entries with access routes, costs and evaluation status. [02-video-stack/canonical.json](02-video-stack/canonical.json) shows which of them Auny uses and in what order.
 
 ### Which AI tools help with animation?
 
-Animation sits inside the video stack. Start with the animation steps in [video/canonical.json](video/canonical.json), then check the image-to-video entries in [video/inventory.json](video/inventory.json). Design motion tools are listed under "Animation, video & film" in [design/inventory.json](design/inventory.json).
+Animation sits inside the video stack. Start with the animation steps in [02-video-stack/canonical.json](02-video-stack/canonical.json), then check the image-to-video entries in [02-video-stack/inventory.json](02-video-stack/inventory.json). Design motion tools are listed under "Animation, video & film" in [01-design-stack/inventory.json](01-design-stack/inventory.json).
 
 ### Which AI tools do designers use?
 
-[design/canonical.json](design/canonical.json) lists 26 core free and freemium tools with 4 workflows. [design/inventory.json](design/inventory.json) adds 291 entries across 13 categories, including AI image and design generation.
+[01-design-stack/canonical.json](01-design-stack/canonical.json) lists 26 core free and freemium tools with 4 workflows. [01-design-stack/inventory.json](01-design-stack/inventory.json) adds 291 entries across 13 categories, including AI image and design generation.
 
 ### Which AI tools help with UI design?
 
-UI sits inside the design stack. The web interface workflow in [design/README.md](design/README.md) covers layout, tokens, accessible controls and checks. The inventory has "UI libraries & systems" and "Galleries & UI inspiration" categories.
+UI sits inside the design stack. The web interface workflow in [01-design-stack/README.md](01-design-stack/README.md) covers layout, tokens, accessible controls and checks. The inventory has "UI libraries & systems" and "Galleries & UI inspiration" categories.
 
 ### How do I submit a workflow?
 
@@ -62,7 +62,8 @@ Yes. Follow [Propose a new stack](CONTRIBUTING.md#propose-a-new-stack) and open 
 
 ## Read next
 
-- [Site guides](https://aunysillyme.dev/stack/): illustrated video and design guides.
+- [Site guides](https://aunysillyme.dev/stacks/): illustrated video and design guides.
+- [Repository media and reference assets](docs/README.md).
 - [CONTRIBUTING.md](CONTRIBUTING.md): workflow format, credit and certification.
 - [CHANGELOG.md](CHANGELOG.md): what changed and when.
 

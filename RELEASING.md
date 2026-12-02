@@ -1,5 +1,14 @@
 # Releasing
 
 1. Update CHANGELOG.md with the release version and date.
-2. Tag the release as `vX.Y.Z` on main. Tags matching `v*` are protected.
-3. Run `gh release create vX.Y.Z` with release notes from CHANGELOG.md.
+2. Run all three checks in a clean checkout of the committed tree you intend to tag. Continue only if they all pass.
+
+   ```sh
+   python3 scripts/validate.py
+   python3 scripts/sync_tiers.py --check
+   python3 -m unittest discover -s tests -v
+   ```
+
+3. Tag the release as `vX.Y.Z` on main. Tags matching `v*` are protected.
+4. Run `gh release create vX.Y.Z` with release notes from CHANGELOG.md.
+5. Open the published GitHub release page and verify the tag and release notes. Follow the release's compare link in CHANGELOG.md and confirm the comparison ends at that tag.

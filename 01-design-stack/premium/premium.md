@@ -2,7 +2,7 @@
 
 Paid, subscription, metered API, or paywalled resources.
 
-Reviewed 2026-11-18 · 16 entries · Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#inventory
+Reviewed 2026-11-18 · 16 entries · Source: https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#inventory
 
 - **[Scrolltide](https://scrolltide.co)**: UI libraries & systems | UI library | Paid / paywalled (`paid`): Scroll-driven web patterns.
 - **[Mobbin](https://mobbin.com)**: UI libraries & systems | UI library | Paid / paywalled (`paid`): Library of real app screens and flows.

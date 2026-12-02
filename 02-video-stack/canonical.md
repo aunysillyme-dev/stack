@@ -2,7 +2,7 @@
 
 Curated by @aunysillyme · Reviewed 2026-11-18
 
-Source: https://aunysillyme.dev/stack/video/
+Source: https://aunysillyme.dev/stacks/video/
 
 ## Core tools (13)
 
@@ -24,7 +24,7 @@ Source: https://aunysillyme.dev/stack/video/
 
 ### Video production from brief to delivery
 
-Source: https://aunysillyme.dev/stack/video/#pipeline
+Source: https://aunysillyme.dev/stacks/video/#pipeline
 
 1. Start with the idea and purpose. Write what the video is about, who it is for, what the viewer should understand or feel, and where it will be watched. Decide the format, approximate duration, aspect ratio, deadline and available budget.
 2. Collect the inputs. Gather the song or script, source footage, approved reference images, character details, brand assets and any examples. Keep the original files. For an explainer, verify claims and collect the real screen captures or demonstrations.
@@ -39,7 +39,7 @@ Source: https://aunysillyme.dev/stack/video/#pipeline
 
 ### Create a still image
 
-Source: https://aunysillyme.dev/stack/video/#image
+Source: https://aunysillyme.dev/stacks/video/#image
 
 1. Define the idea. What are you making, for whom, and what should the viewer see or understand? Note the story or message and the feeling it should carry.
 2. Build the visual direction. Choose a subject, setting, palette, lighting, composition and texture that support that feeling.
@@ -49,7 +49,7 @@ Source: https://aunysillyme.dev/stack/video/#image
 
 ### Keep a character consistent
 
-Source: https://aunysillyme.dev/stack/video/#character
+Source: https://aunysillyme.dev/stacks/video/#character
 
 1. Create a reference sheet. In GPT Image, describe the character’s defining features, wardrobe, personality and world. Ask for front, side, three-quarter and back views, plus expressions and poses.
 2. Choose a clean reference. Check that the views look like the same character. If the sheet is busy, save a clear individual image too.
@@ -58,7 +58,7 @@ Source: https://aunysillyme.dev/stack/video/#character
 
 ### Animate stills to a finished song
 
-Source: https://aunysillyme.dev/stack/video/#music
+Source: https://aunysillyme.dev/stacks/video/#music
 
 1. Plan to the track. Listen to the finished song, identify its sections and make a shot list tied to the story, lyrics and musical changes.
 2. Generate fresh stills. Mix character shots with environments and details. Keep identity, wardrobe, palette and story consistent.
@@ -69,7 +69,7 @@ Source: https://aunysillyme.dev/stack/video/#music
 
 ### Build a lyric-led storyboard
 
-Source: https://aunysillyme.dev/stack/video/#storyboard
+Source: https://aunysillyme.dev/stacks/video/#storyboard
 
 1. Share the brief. Provide the title, genre, mood, palette, album art and lyrics. Ask for an image for each lyric line.
 2. Fill the gaps. Ask for additional images in the same style, without text, for intros, instrumental sections and outros.

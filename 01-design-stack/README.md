@@ -1,6 +1,6 @@
 # Design stack
 
-[Read Auny's Design Stack guide](https://aunysillyme.dev/stack/design/) for the searchable web directory and workflow overview.
+[Read Auny's Design Stack guide](https://aunysillyme.dev/stacks/design/) for the searchable web directory and workflow overview.
 
 Auny's curated design tools, step-by-step workflows and 291-entry resource inventory organized across 13 categories.
 

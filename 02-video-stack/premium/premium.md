@@ -2,7 +2,7 @@
 
 Paid, subscription, metered API, or paywalled resources.
 
-Reviewed 2026-11-18 · 28 entries · Source: https://aunysillyme.dev/stack/video/i2v-model-inventory.csv
+Reviewed 2026-11-18 · 28 entries · Source: https://aunysillyme.dev/stacks/video/i2v-model-inventory.csv
 
 - **[Adobe Firefly Video](https://firefly.adobe.com/)**: Firefly | Model | Live in stack (`subscription`): First/last frame supported; account controls vary
 - **[Grok Imagine](https://grok.com/imagine)**: Grok | Product / model route | Live in stack (`subscription`): Used for stills and animation

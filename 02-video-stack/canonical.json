@@ -1,7 +1,7 @@
 {
   "author": "aunysillyme",
   "reviewed": "2026-11-18",
-  "source": "https://aunysillyme.dev/stack/video/",
+  "source": "https://aunysillyme.dev/stacks/video/",
   "tools": [
     {
       "name": "ChatGPT Images",
@@ -72,7 +72,7 @@
   "workflows": [
     {
       "name": "Video production from brief to delivery",
-      "source": "https://aunysillyme.dev/stack/video/#pipeline",
+      "source": "https://aunysillyme.dev/stacks/video/#pipeline",
       "steps": [
         "Start with the idea and purpose. Write what the video is about, who it is for, what the viewer should understand or feel, and where it will be watched. Decide the format, approximate duration, aspect ratio, deadline and available budget.",
         "Collect the inputs. Gather the song or script, source footage, approved reference images, character details, brand assets and any examples. Keep the original files. For an explainer, verify claims and collect the real screen captures or demonstrations.",
@@ -88,7 +88,7 @@
     },
     {
       "name": "Create a still image",
-      "source": "https://aunysillyme.dev/stack/video/#image",
+      "source": "https://aunysillyme.dev/stacks/video/#image",
       "steps": [
         "Define the idea. What are you making, for whom, and what should the viewer see or understand? Note the story or message and the feeling it should carry.",
         "Build the visual direction. Choose a subject, setting, palette, lighting, composition and texture that support that feeling.",
@@ -99,7 +99,7 @@
     },
     {
       "name": "Keep a character consistent",
-      "source": "https://aunysillyme.dev/stack/video/#character",
+      "source": "https://aunysillyme.dev/stacks/video/#character",
       "steps": [
         "Create a reference sheet. In GPT Image, describe the character’s defining features, wardrobe, personality and world. Ask for front, side, three-quarter and back views, plus expressions and poses.",
         "Choose a clean reference. Check that the views look like the same character. If the sheet is busy, save a clear individual image too.",
@@ -109,7 +109,7 @@
     },
     {
       "name": "Animate stills to a finished song",
-      "source": "https://aunysillyme.dev/stack/video/#music",
+      "source": "https://aunysillyme.dev/stacks/video/#music",
       "steps": [
         "Plan to the track. Listen to the finished song, identify its sections and make a shot list tied to the story, lyrics and musical changes.",
         "Generate fresh stills. Mix character shots with environments and details. Keep identity, wardrobe, palette and story consistent.",
@@ -121,7 +121,7 @@
     },
     {
       "name": "Build a lyric-led storyboard",
-      "source": "https://aunysillyme.dev/stack/video/#storyboard",
+      "source": "https://aunysillyme.dev/stacks/video/#storyboard",
       "steps": [
         "Share the brief. Provide the title, genre, mood, palette, album art and lyrics. Ask for an image for each lyric line.",
         "Fill the gaps. Ask for additional images in the same style, without text, for intros, instrumental sections and outros.",

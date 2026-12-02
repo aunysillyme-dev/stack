@@ -1,6 +1,6 @@
 # Video stack
 
-[Read Auny’s complete guide](https://aunysillyme.dev/stack/video/) for the storyboards, prompts, finishing checklist and model comparison.
+[Read Auny’s complete guide](https://aunysillyme.dev/stacks/video/) for the storyboards, prompts, finishing checklist and model comparison.
 
 - **Tools and workflows:** [canonical.md](canonical.md) (plain text) · [canonical.json](canonical.json) includes image creation, character continuity, animation, editing and finishing.
 - **Image-to-video inventory (28):** [inventory.md](inventory.md) (plain text) · [inventory.json](inventory.json) records the guide’s dated model and platform entries, including access routes, costs and evaluation status. “Evaluating” records a candidate. “Parked” records a choice set aside.
@@ -15,5 +15,5 @@ Captured on November 18, 2026. The JSON files are committed snapshots. Reading a
 
 | Input | SHA-256 |
 | --- | --- |
-| [Video guide](https://aunysillyme.dev/stack/video/) | `a9bdd4789f9557342c81a4f80e24f158cbc5dbb14e25ba852df69ec387672f6a` |
-| [Image-to-video CSV](https://aunysillyme.dev/stack/video/i2v-model-inventory.csv) | `89c53d5f6bd507657a318a752cd54578117c61530a9af12689692ae7d6c6f01b` |
+| [Video guide](https://aunysillyme.dev/stacks/video/) | `a9bdd4789f9557342c81a4f80e24f158cbc5dbb14e25ba852df69ec387672f6a` |
+| [Image-to-video CSV](https://aunysillyme.dev/stacks/video/i2v-model-inventory.csv) | `89c53d5f6bd507657a318a752cd54578117c61530a9af12689692ae7d6c6f01b` |

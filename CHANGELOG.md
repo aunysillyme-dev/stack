@@ -22,4 +22,4 @@ All notable changes to this project are documented here. The format follows [Kee
 - Moved Video and Design collections to the repository root.
 
 [Unreleased]: https://github.com/aunysillyme-dev/stack/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/aunysillyme-dev/stack/compare/6558cd5...5a26372
+[0.1.0]: https://github.com/aunysillyme-dev/stack/compare/6558cd5...v0.1.0

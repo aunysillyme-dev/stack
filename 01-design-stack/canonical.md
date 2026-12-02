@@ -2,7 +2,7 @@
 
 Curated by @aunysillyme · Reviewed 2026-11-18
 
-Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md
+Source: https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md
 
 ## Core tools (26)
 
@@ -37,7 +37,7 @@ Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md
 
 ### Design production from research to QA gate
 
-Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#how-a-design-job-runs
+Source: https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#how-a-design-job-runs
 
 1. Research before drawing. Collect the same artifact from 8 to 12 peer brands alongside recent award-winning work in the category, then record what holds up, what fails and which cliches to skip.
 2. Choose directions by mechanism. Propose directions that differ in how they work (type-led system, structural metaphor or interactive behavior) rather than one idea styled three ways, and tie every brief adjective to something observable.
@@ -47,7 +47,7 @@ Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#how-
 
 ### Web interface and landing-page build
 
-Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#web-interface-workflow
+Source: https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#web-interface-workflow
 
 1. Benchmark layout patterns and typography pairings against curated web galleries (Minimal Gallery, Footer.design, CTA Gallery) and pull relevant DESIGN.md rules before writing markup.
 2. Lock color, spacing and type tokens first using Radix 12-step contrast semantics, OKLCH lightness checks and Style Dictionary or CSS custom properties.
@@ -57,7 +57,7 @@ Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#web-
 
 ### Brand mark, icon system and token handoff
 
-Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#brand-and-token-workflow
+Source: https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#brand-and-token-workflow
 
 1. Audit peer brand guidelines and search USPTO Design Search Codes to confirm the visual direction does not collide with crowded category shapes.
 2. Draft distinctive vector mark concepts in Penpot, Figma or Recraft and refine grid, clearspace and lockup geometry.
@@ -67,7 +67,7 @@ Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#bran
 
 ### Interactive shader, 3D hero and product-demo motion
 
-Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#motion-and-shader-workflow
+Source: https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#motion-and-shader-workflow
 
 1. Select camera motion, curve timing and pacing references from 60fps.design, Shot Cafe or Eyecannndy before building effects.
 2. Build layered WebGL, 3D or faux-UI product scenes using Paper Shaders, Three.js, Stageshow or Rive state machines with explicit pointer and viewport budgets.

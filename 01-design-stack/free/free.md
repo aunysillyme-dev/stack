@@ -2,7 +2,7 @@
 
 Free and open-access tools and resources.
 
-Reviewed 2026-11-18 · 244 entries · Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#inventory
+Reviewed 2026-11-18 · 244 entries · Source: https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#inventory
 
 - **[Stageshow](https://github.com/benjitaylor/skills)**: Agent skills & DESIGN.md | Agent skill | Free / open access (`free`): Build faux product UI and animated cursor demos for hero images and feature cards.
 - **[frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design)**: Agent skills & DESIGN.md | Agent skill | Free / open access (`free`): Anthropic's skill for distinctive, production-grade front ends.

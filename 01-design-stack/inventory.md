@@ -2,7 +2,7 @@
 
 Plain-text index of all 291 recorded resources in `01-design-stack/inventory.json`.
 
-Reviewed 2026-11-18 · Source: https://github.com/aunysillyme-dev/stack/blob/main/design/README.md#inventory
+Reviewed 2026-11-18 · Source: https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#inventory
 
 - [Free resources](free/free.md)
 - [Freemium resources](freemium/freemium.md)

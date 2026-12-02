@@ -72,7 +72,7 @@ def render_entries_md(heading: str, intro: str, source: str, reviewed: str, entr
     for entry in entries:
         model_note = f" (`{entry['model_id']}`)" if entry.get("model_id") else ""
         lines.append(
-            f"- **[{entry['name']}]({entry['link']})**{model_note} — "
+            f"- **[{entry['name']}]({entry['link']})**{model_note}: "
             f"{entry['route']} · {entry['type']} · {entry['status']} (`{entry['cost_class']}`): {entry['notes']}"
         )
     lines.append("")

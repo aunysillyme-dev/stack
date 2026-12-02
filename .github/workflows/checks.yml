@@ -12,16 +12,23 @@ jobs:
   main:
     name: Validate main
     if: github.event_name == 'push'
+    concurrency:
+      group: stack-main-${{ github.ref }}
+      cancel-in-progress: true
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
       - run: python3 scripts/validate.py
+      - run: python3 scripts/sync_tiers.py --check
       - run: python3 -m unittest discover -s tests
   data:
     name: Validate stack data
     if: github.event_name == 'pull_request'
+    concurrency:
+      group: stack-data-${{ github.ref }}
+      cancel-in-progress: true
     runs-on: ubuntu-latest
     steps:
       - name: Read the base branch validator
