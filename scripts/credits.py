@@ -23,7 +23,10 @@ def escape(value):
 
 def render(root):
     validator.validate(root)
-    lines = ["<!-- credits:start -->", "## Credits", "",
+    lines = ["<!-- credits:start -->", "",
+             '<a id="credits"></a>', "",
+             '## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-08-light.svg">'
+             '<img src="docs/readme/section-08.svg" alt="08 / Credits" width="550" height="40"></picture>', "",
              "- [@aunysillyme](https://github.com/aunysillyme): Curated the [Video tools and workflows](02-video-stack/canonical.json), including the production pipeline and creative techniques.",
              "- [@aunysillyme](https://github.com/aunysillyme): Curated the [Design tools and workflows](01-design-stack/canonical.json) and the [design resource inventory](01-design-stack/inventory.json)."]
     paths = (path for name in validator.category_names(root)

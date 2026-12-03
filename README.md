@@ -1,7 +1,12 @@
 # Stack
 
-[![Stack review](https://github.com/aunysillyme-dev/stack/actions/workflows/checks.yml/badge.svg)](https://github.com/aunysillyme-dev/stack/actions/workflows/checks.yml)
-[![License: CC BY 4.0 data, MIT code](https://img.shields.io/badge/license-CC%20BY%204.0%20data%20%2F%20MIT%20code-blue)](LICENSE.md)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/wordmark-dark.svg">
+  <img src="docs/readme/wordmark-light.svg" alt="Stack wordmark" width="211">
+</picture>
+
+[![Stack review](https://img.shields.io/github/actions/workflow/status/aunysillyme-dev/stack/checks.yml?label=Stack%20review&style=flat-square&logo=github&logoColor=3DF07A&labelColor=0E1712&color=0E1712)](https://github.com/aunysillyme-dev/stack/actions/workflows/checks.yml)
+[![License: CC BY 4.0 data, MIT code](https://img.shields.io/badge/license-CC%20BY%204.0%20data%20%2F%20MIT%20code-0E1712?style=flat-square&labelColor=0E1712&logo=creativecommons&logoColor=3DF07A)](LICENSE.md)
 
 **Stack is a growing directory of AI stacks for anything people build with AI: curated tools, models and workflows as open JSON. Video and design are the first two live stacks, compute and more are coming, and anyone can propose a new stack.** Start with the video or design stack, share a workflow, or propose a new stack.
 
@@ -13,28 +18,48 @@ Without: scattered blog posts, dead links and lists nobody updates.
 
 With: curated stacks of tools, models and workflows for any kind of AI work, kept current by contributors.
 
-## Choose a stack
+<img src="docs/readme/divider.svg" alt="Green section divider" width="960">
+
+<a id="choose-a-stack"></a>
+
+## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-01-light.svg"><img src="docs/readme/section-01.svg" alt="01 / Choose a stack" width="550" height="40"></picture>
 
 | Stack | Start here | What’s available |
 | --- | --- | --- |
 | [01 Design](01-design-stack/) | [Read the design guide](https://aunysillyme.dev/stacks/design/) | 26 core tools and 4 workflows ([plain text](01-design-stack/canonical.md) · [JSON](01-design-stack/canonical.json)), plus 291 resources ([inventory.md](01-design-stack/inventory.md) · [free/](01-design-stack/free/free.md) · [freemium/](01-design-stack/freemium/freemium.md) · [premium/](01-design-stack/premium/premium.md)) and [community/](01-design-stack/community/). |
 | [02 Video](02-video-stack/) | [Read the video guide](https://aunysillyme.dev/stacks/video/) | Storyboarding, consistent characters, animation and editing ([plain text](02-video-stack/canonical.md) · [JSON](02-video-stack/canonical.json)), plus 28 I2V model entries ([inventory.md](02-video-stack/inventory.md) · [free/](02-video-stack/free/free.md) · [freemium/](02-video-stack/freemium/freemium.md) · [premium/](02-video-stack/premium/premium.md)) and [community/](02-video-stack/community/). |
 
-## Make a music video from stills
+<img src="docs/readme/divider.svg" alt="Green section divider" width="960">
+
+<a id="make-a-music-video-from-stills"></a>
+
+## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-02-light.svg"><img src="docs/readme/section-02.svg" alt="02 / Make a music video from stills" width="550" height="40"></picture>
 
 Start with a finished track. Mark the changes in the song, plan a shot for each section and create stills that keep the character and palette consistent. Animate the selected stills, check motion and facial continuity, then cut the clips to the mastered audio. [Follow the music-video walkthrough](https://aunysillyme.dev/stacks/video/#music) or [read the steps in plain text](02-video-stack/canonical.md) ([JSON](02-video-stack/canonical.json)).
 
-## Use the collection as data
+<img src="docs/readme/divider.svg" alt="Green section divider" width="960">
+
+<a id="use-the-collection-as-data"></a>
+
+## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-03-light.svg"><img src="docs/readme/section-03.svg" alt="03 / Use the collection as data" width="550" height="40"></picture>
 
 Start with [the catalog](catalog.json). Each numbered stack folder (`01-design-stack/`, `02-video-stack/`, and future stacks like `03-image-stack/`) contains a `stack.json`, human-readable Markdown (`canonical.md`, `inventory.md`), machine-readable JSON (`canonical.json`, `inventory.json`), and `free/`, `freemium/`, and `premium/` subfolders with both `.md` and `.json`. These committed files can be read offline. Check current pricing and terms with the provider when choosing a model.
 
-## Share and reuse a workflow
+<img src="docs/readme/divider.svg" alt="Green section divider" width="960">
+
+<a id="share-and-reuse-a-workflow"></a>
+
+## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-04-light.svg"><img src="docs/readme/section-04.svg" alt="04 / Share and reuse a workflow" width="550" height="40"></picture>
 
 Start with [the template](templates/workflow.json). Record the inputs, tools, access, steps, output and how you verified it. Workflows can use free tools, paid tools or both. An accepted entry stays under its author’s GitHub handle. The [generated credits](#credits) describe each contributor’s work. [Contribution and credit instructions](CONTRIBUTING.md)
 
 A maintainer can select a merged workflow for the separately published website guide and preserve its attribution there. See the [licenses for data and code](LICENSE.md) and the [contributor certification](CONTRIBUTOR-CERTIFICATION.md). Use [private vulnerability reporting](https://github.com/aunysillyme-dev/stack/security/advisories/new) for security reports.
 
-## Common questions
+<img src="docs/readme/divider.svg" alt="Green section divider" width="960">
+
+<a id="common-questions"></a>
+
+## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-05-light.svg"><img src="docs/readme/section-05.svg" alt="05 / Common questions" width="550" height="40"></picture>
 
 ### What are the best AI tools for video generation?
 
@@ -60,21 +85,34 @@ Copy [templates/workflow.json](templates/workflow.json), fill in the inputs, too
 
 Yes. Follow [Propose a new stack](CONTRIBUTING.md#propose-a-new-stack) and open a [New stack issue](https://github.com/aunysillyme-dev/stack/issues/new?template=new-stack.yml).
 
-## Read next
+<img src="docs/readme/divider.svg" alt="Green section divider" width="960">
+
+<a id="read-next"></a>
+
+## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-06-light.svg"><img src="docs/readme/section-06.svg" alt="06 / Read next" width="550" height="40"></picture>
 
 - [Site guides](https://aunysillyme.dev/stacks/): illustrated video and design guides.
 - [Repository media and reference assets](docs/README.md).
 - [CONTRIBUTING.md](CONTRIBUTING.md): workflow format, credit and certification.
 - [CHANGELOG.md](CHANGELOG.md): what changed and when.
 
-## License
+<img src="docs/readme/divider.svg" alt="Green section divider" width="960">
+
+<a id="license"></a>
+
+## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-07-light.svg"><img src="docs/readme/section-07.svg" alt="07 / License" width="550" height="40"></picture>
 
 Data is CC BY 4.0 and code is MIT. See [LICENSE.md](LICENSE.md).
 
 For agents: start with [AGENTS.md](AGENTS.md) and [llms.txt](llms.txt).
 
+<img src="docs/readme/divider.svg" alt="Green section divider" width="960">
+
 <!-- credits:start -->
-## Credits
+
+<a id="credits"></a>
+
+## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-08-light.svg"><img src="docs/readme/section-08.svg" alt="08 / Credits" width="550" height="40"></picture>
 
 - [@aunysillyme](https://github.com/aunysillyme): Curated the [Video tools and workflows](02-video-stack/canonical.json), including the production pipeline and creative techniques.
 - [@aunysillyme](https://github.com/aunysillyme): Curated the [Design tools and workflows](01-design-stack/canonical.json) and the [design resource inventory](01-design-stack/inventory.json).

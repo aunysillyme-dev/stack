@@ -46,6 +46,20 @@ class CreditTests(unittest.TestCase):
                                str(self.base), str(self.proposed)], input=self.diff,
                               env=dict(os.environ, PR_AUTHOR="alice", PR_BODY=body, PR_NUMBER="42"), capture_output=True)
 
+    def test_credit_heading_is_generated_with_anchor_and_theme_variants(self):
+        readme = self.proposed / "README.md"
+        expected = (
+            '<a id="credits"></a>\n\n'
+            '## <picture><source media="(prefers-color-scheme: light)" srcset="docs/readme/section-08-light.svg">'
+            '<img src="docs/readme/section-08.svg" alt="08 / Credits" width="550" height="40"></picture>'
+        )
+        self.update_readme()
+        readme.write_text(readme.read_text().replace(expected, "## Credits"))
+        self.assertNotEqual(self.check().returncode, 0)
+        self.update_readme()
+        self.assertIn(f"<!-- credits:start -->\n\n{expected}\n\n- ", readme.read_text())
+        self.assertEqual(self.check().returncode, 0)
+
     def test_new_submitter_and_shared_credit(self):
         self.obj["credits"].append({"handle": "bob", "contribution": "Tested the final export"})
         self.save()
@@ -69,7 +83,8 @@ class CreditTests(unittest.TestCase):
         self.obj["credits"][0]["contribution"] = 'Made ![image](https://evil.example/a) <img src=x> & [link](https://evil.example) @person'
         self.save()
         self.update_readme()
-        result = (self.proposed / "README.md").read_text()
+        result = next(line for line in (self.proposed / "README.md").read_text().splitlines()
+                      if line.startswith("- [@alice]"))
         self.assertIn(r'\!\[image\]\(https&#58;//evil\.example/a\)', result)
         self.assertIn('&lt;img src=x&gt;', result)
         self.assertNotIn('<img', result)
