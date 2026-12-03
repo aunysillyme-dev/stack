@@ -8,7 +8,7 @@
 [![Stack review](https://img.shields.io/github/actions/workflow/status/aunysillyme-dev/stack/checks.yml?label=Stack%20review&style=flat-square&logo=github&logoColor=3DF07A&labelColor=0E1712&color=0E1712)](https://github.com/aunysillyme-dev/stack/actions/workflows/checks.yml)
 [![License: CC BY 4.0 data, MIT code](https://img.shields.io/badge/license-CC%20BY%204.0%20data%20%2F%20MIT%20code-0E1712?style=flat-square&labelColor=0E1712&logo=creativecommons&logoColor=3DF07A)](LICENSE.md)
 
-**Stack is a growing directory of AI stacks for anything people build with AI: curated tools, models and workflows as open JSON. Video and design are the first two live stacks, compute and more are coming, and anyone can propose a new stack.**
+**Stack is a growing directory of AI stacks for anything people build with AI: curated tools, models and workflows as open JSON. Video, design and color are the live stacks, compute and more are coming, and anyone can propose a new stack.**
 
 Start with the video or design stack, share a workflow, or propose a new stack.
 
@@ -30,6 +30,7 @@ Start with the video or design stack, share a workflow, or propose a new stack.
 | --- | --- | --- |
 | [01 Design](01-design-stack/) | [Read the design guide](https://aunysillyme.dev/stacks/design/) | 26 core tools and 4 workflows<br>([plain text](01-design-stack/canonical.md) · [JSON](01-design-stack/canonical.json)),<br>plus 291 resources<br>([inventory.md](01-design-stack/inventory.md) · [free/](01-design-stack/free/free.md) · [freemium/](01-design-stack/freemium/freemium.md) · [premium/](01-design-stack/premium/premium.md)) and [community/](01-design-stack/community/). |
 | [02 Video](02-video-stack/) | [Read the video guide](https://aunysillyme.dev/stacks/video/) | Storyboarding, consistent characters, animation and editing<br>([plain text](02-video-stack/canonical.md) · [JSON](02-video-stack/canonical.json)),<br>plus 28 I2V model entries<br>([inventory.md](02-video-stack/inventory.md) · [free/](02-video-stack/free/free.md) · [freemium/](02-video-stack/freemium/freemium.md) · [premium/](02-video-stack/premium/premium.md)) and [community/](02-video-stack/community/). |
+| [03 Color](03-color-stack/) | [Read the color stack](03-color-stack/README.md) | 13 core tools and 4 workflows for OKLCH ramps, tokens, contrast and gradients<br>([plain text](03-color-stack/canonical.md) · [JSON](03-color-stack/canonical.json)),<br>plus 20 resources<br>([inventory.md](03-color-stack/inventory.md) · [free/](03-color-stack/free/free.md) · [freemium/](03-color-stack/freemium/freemium.md) · [premium/](03-color-stack/premium/premium.md)) and [community/](03-color-stack/community/). |
 
 <img src="docs/readme/divider.svg" alt="Green section divider" width="960">
 

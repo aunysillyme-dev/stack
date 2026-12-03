@@ -1,0 +1,119 @@
+{
+  "author": "aunysillyme",
+  "reviewed": "2026-12-03",
+  "source": "https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md",
+  "tools": [
+    {
+      "name": "OKLCH Color Picker & Converter",
+      "url": "https://oklch.com",
+      "use": "Pick and convert colors in OKLCH, see which values fall outside sRGB or P3, and copy CSS-ready oklch() values for ramps."
+    },
+    {
+      "name": "Leonardo",
+      "url": "https://leonardocolor.io/",
+      "use": "Apache-2.0 Adobe tool that generates color scales and full themes from target contrast ratios, with color-blind difference checks."
+    },
+    {
+      "name": "Harmony",
+      "url": "https://evilmartians.com/opensource/harmony",
+      "use": "Free Figma Community plugin from Evil Martians that builds consistent, contrast-controlled UI shades with P3 support."
+    },
+    {
+      "name": "Realtime Colors",
+      "url": "https://www.realtimecolors.com/",
+      "use": "Free live preview of a palette on a sample web page with contrast and font-scale checks."
+    },
+    {
+      "name": "Coolors",
+      "url": "https://coolors.co",
+      "use": "Palette generator with image extraction, a contrast checker and Tailwind and CSS export; free tier plus Pro."
+    },
+    {
+      "name": "Radix color scale",
+      "url": "https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale",
+      "use": "Reference for what each step of a 12-step UI scale is for: backgrounds, borders, solids and text."
+    },
+    {
+      "name": "oklch-skill",
+      "url": "https://github.com/jakubkrehel/oklch-skill",
+      "use": "Agent skill for building palettes, ramps and contrast-safe pairs in OKLCH."
+    },
+    {
+      "name": "Style Dictionary",
+      "url": "https://styledictionary.com/",
+      "use": "Turns one token file into CSS variables, Tailwind, iOS and Android color outputs."
+    },
+    {
+      "name": "Flexoki",
+      "url": "https://stephango.com/flexoki",
+      "use": "MIT-licensed ink-on-paper palette by Steph Ango: paper and black bases plus eight accents with light and dark values."
+    },
+    {
+      "name": "Paper Shaders",
+      "url": "https://shaders.paper.design/",
+      "use": "Apache-2.0 React WebGL2 shaders for mesh gradients, grain and halftone backgrounds built from your palette."
+    },
+    {
+      "name": "W3C contrast minimum guidance",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "use": "The 4.5:1 and 3:1 text contrast rules every palette role pair is checked against."
+    },
+    {
+      "name": "W3C text-over-image failure F83",
+      "url": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F83",
+      "use": "Why text over a gradient is tested at its worst local region, not its average color."
+    },
+    {
+      "name": "Playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "use": "Renders a palette applied to a real page in light and dark modes for screenshots and checks."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Saved palette to design tokens",
+      "source": "https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#saved-palette-to-design-tokens",
+      "steps": [
+        "Pick one saved palette and write down where it came from: creator, link and license. If the license is unknown, use it as a reference only and build your own values.",
+        "Read the anchor colors into the OKLCH Color Picker and note each hue, chroma and lightness.",
+        "Build a 50 to 900 ramp per hue in Leonardo or Harmony, keeping lightness steps even and chroma inside the sRGB gamut.",
+        "Assign roles by step (background, surface, border, solid, text) following the Radix scale guidance.",
+        "Export the ramps and roles as tokens with Style Dictionary (CSS variables and Tailwind).",
+        "Check every text and background role pair against WCAG 2.2 contrast minimums and fix failures by moving lightness, not hue."
+      ]
+    },
+    {
+      "name": "Give your AI a palette instead of its default",
+      "source": "https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#give-your-ai-a-palette-instead-of-its-default",
+      "steps": [
+        "Choose a base pair (paper and ink), one primary and up to six semantic accents for danger, warning, success, info, link and highlight.",
+        "Write them as tokens with a role and a one-line rule each, for example: accent only for the primary action.",
+        "Add explicit bans to the brief: no pure white background, no default purple-to-blue gradient, no more than one accent per screen.",
+        "Put the tokens and rules in the project's DESIGN.md or agent instructions so every generation reads them.",
+        "Generate a test screen, render it in light and dark with Playwright and compare it to the tokens before accepting the output."
+      ]
+    },
+    {
+      "name": "Readable text on gradients",
+      "source": "https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#readable-text-on-gradients",
+      "steps": [
+        "Define the gradient as explicit stops (position and hex) rather than an image.",
+        "Place the text and find the lightest and darkest regions it covers at every breakpoint.",
+        "Measure contrast against the worst region, per W3C failure F83, not the gradient's average.",
+        "If it fails, add a scrim, shift the stops under the text or move the text, then re-measure.",
+        "Check the result at reduced motion and in a grayscale screenshot to confirm hierarchy without hue."
+      ]
+    },
+    {
+      "name": "Palette rules an agent can follow",
+      "source": "https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#palette-rules-an-agent-can-follow",
+      "steps": [
+        "Record the palette ratio: roughly how much of a screen is base, surface, ink and accent.",
+        "List core hexes with role names and the contrast each passes with its partner.",
+        "Write do and don't rules in plain sentences an agent can test, for example: primary buttons use solid-600 on paper only.",
+        "Save it as a DESIGN.md color section next to the tokens and link it from the agent instructions.",
+        "Ask an agent to build one screen from the file alone and check that every color on it maps to a listed token."
+      ]
+    }
+  ]
+}
