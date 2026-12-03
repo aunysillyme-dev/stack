@@ -112,11 +112,16 @@ A maintainer can select a merged workflow for the separately published website g
 
 ### How do I submit a workflow?
 
-Copy [templates/workflow.json](templates/workflow.json), fill in the inputs, tools, steps and how you verified the result, and open a pull request following [CONTRIBUTING.md](CONTRIBUTING.md).
+1. Copy [templates/workflow.json](templates/workflow.json).
+2. Fill in the inputs, tools, steps and how you verified the result.
+3. Open a pull request following [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Can I add a new kind of stack?
 
-Yes. Follow [Propose a new stack](CONTRIBUTING.md#propose-a-new-stack) and open a [New stack issue](https://github.com/aunysillyme-dev/stack/issues/new?template=new-stack.yml).
+Yes.
+
+1. Follow [Propose a new stack](CONTRIBUTING.md#propose-a-new-stack).
+2. Open a [New stack issue](https://github.com/aunysillyme-dev/stack/issues/new?template=new-stack.yml).
 
 <img src="docs/readme/divider.svg" alt="Green section divider" width="960">
 
