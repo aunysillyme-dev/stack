@@ -6,6 +6,7 @@ Auny's curated design tools, step-by-step workflows and 291-entry resource inven
 
 - **Core tools and workflows:** [canonical.md](canonical.md) (plain text) · [canonical.json](canonical.json)
 - **Full resource inventory (291):** [inventory.md](inventory.md) (plain text) · [inventory.json](inventory.json)
+- **Resources by category (13):** [categories/](categories/README.md), one Markdown list and one JSON file per category
 - **Resources by tier:** [free/](free/free.md) (`244`, [JSON](free/free.json)) · [freemium/](freemium/freemium.md) (`31`, [JSON](freemium/freemium.json)) · [premium/](premium/premium.md) (`16`, [JSON](premium/premium.json))
 - **Community workflows:** [community/](community/) organized by GitHub login. [Submit a workflow](../CONTRIBUTING.md).
 - **Category metadata:** [stack.json](stack.json)
@@ -48,19 +49,19 @@ Every entry in [inventory.json](inventory.json) records its category, access tie
 
 | Category | Free & freemium | Paid | Total |
 | --- | ---: | ---: | ---: |
-| 01. Agent skills & DESIGN.md | 26 | 0 | 26 |
-| 02. UI libraries & systems | 32 | 4 | 36 |
-| 03. Shaders & 3D | 18 | 3 | 21 |
-| 04. Animation, video & film | 34 | 2 | 36 |
-| 05. AI image & design generation | 9 | 2 | 11 |
-| 06. Software, type & colour tools | 12 | 0 | 12 |
-| 07. Galleries & UI inspiration | 21 | 4 | 25 |
-| 08. Site & craft teardowns | 28 | 0 | 28 |
-| 09. Identity case studies | 16 | 0 | 16 |
-| 10. Trends & award rules | 29 | 1 | 30 |
-| 11. Logo, brand & icons | 22 | 0 | 22 |
-| 12. Tokens, a11y & UX | 18 | 0 | 18 |
-| 13. Vector & generative research | 10 | 0 | 10 |
+| [01. Agent skills & DESIGN.md](categories/01-agent-skills-and-design-md/01-agent-skills-and-design-md.md) | 26 | 0 | 26 |
+| [02. UI libraries & systems](categories/02-ui-libraries-and-systems/02-ui-libraries-and-systems.md) | 32 | 4 | 36 |
+| [03. Shaders & 3D](categories/03-shaders-and-3d/03-shaders-and-3d.md) | 18 | 3 | 21 |
+| [04. Animation, video & film](categories/04-animation-video-and-film/04-animation-video-and-film.md) | 34 | 2 | 36 |
+| [05. AI image & design generation](categories/05-ai-image-and-design-generation/05-ai-image-and-design-generation.md) | 9 | 2 | 11 |
+| [06. Software, type & colour tools](categories/06-software-type-and-colour-tools/06-software-type-and-colour-tools.md) | 12 | 0 | 12 |
+| [07. Galleries & UI inspiration](categories/07-galleries-and-ui-inspiration/07-galleries-and-ui-inspiration.md) | 21 | 4 | 25 |
+| [08. Site & craft teardowns](categories/08-site-and-craft-teardowns/08-site-and-craft-teardowns.md) | 28 | 0 | 28 |
+| [09. Identity case studies](categories/09-identity-case-studies/09-identity-case-studies.md) | 16 | 0 | 16 |
+| [10. Trends & award rules](categories/10-trends-and-award-rules/10-trends-and-award-rules.md) | 29 | 1 | 30 |
+| [11. Logo, brand & icons](categories/11-logo-brand-and-icons/11-logo-brand-and-icons.md) | 22 | 0 | 22 |
+| [12. Tokens, a11y & UX](categories/12-tokens-a11y-and-ux/12-tokens-a11y-and-ux.md) | 18 | 0 | 18 |
+| [13. Vector & generative research](categories/13-vector-and-generative-research/13-vector-and-generative-research.md) | 10 | 0 | 10 |
 | **Total** | **275** | **16** | **291** |
 
 [Browse community workflows](community/) · [Category metadata](stack.json)
