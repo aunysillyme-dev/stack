@@ -2,7 +2,7 @@
 
 Free and open-access tools and resources.
 
-Reviewed 2026-12-03 · 17 entries · Source: https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#inventory
+Reviewed 2026-12-03 · 18 entries · Source: https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#inventory
 
 - **[OKLCH Color Picker & Converter](https://oklch.com)**: OKLCH & scales | Color tool | Free / open access (`free`): Open-source OKLCH and LCH picker and converter with gamut warnings.
 - **[Leonardo](https://leonardocolor.io/)**: OKLCH & scales | Color tool | Free / open access (`free`): Apache-2.0 contrast-ratio-based scale and theme generator from Adobe.
@@ -12,6 +12,7 @@ Reviewed 2026-12-03 · 17 entries · Source: https://github.com/aunysillyme-dev/
 - **[Carbon color overview](https://www.carbondesignsystem.com/building-blocks/foundations/color/overview)**: OKLCH & scales | Reference | Free / open access (`free`): IBM Carbon color token architecture and accessible surface pairing.
 - **[Realtime Colors](https://www.realtimecolors.com/)**: Palette generators & previews | Color tool | Free / open access (`free`): Live palette preview on a sample web page with contrast checks.
 - **[Flexoki](https://stephango.com/flexoki)**: Open palettes | Open palette | Free / open access (`free`): MIT ink-on-paper palette by Steph Ango with light and dark accent values.
+- **[Palettes](https://github.com/aunysillyme-dev/palettes)**: Open palettes | Open palette data | Free / open access (`free`): Licensed palettes with OKLCH values, roles and checked contrast pairs, exported as tokens.
 - **[Style Dictionary](https://styledictionary.com/)**: Tokens & handoff | Token tool | Free / open access (`free`): Builds one token source into CSS, Tailwind and native color outputs.
 - **[GradientDeck UI](https://ui.gradientdeck.com/)**: Tokens & handoff | DESIGN.md collection | Free / open access (`free`): No-signup directory of DESIGN.md token and rule files from real sites.
 - **[Paper Shaders](https://shaders.paper.design/)**: Gradients & shaders | Shader library | Free / open access (`free`): Apache-2.0 React WebGL2 shaders including mesh gradients, grain and halftone.

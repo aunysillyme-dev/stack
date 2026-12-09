@@ -10,7 +10,7 @@ Tools and workflows for turning colors into working palettes: OKLCH ramps, role 
 
 ## Saved palette to design tokens
 
-1. Pick one saved palette and write down where it came from: creator, link and license. If the license is unknown, use it as a reference only and build your own values.
+1. Start from a palette in Palettes, which already records the creator, link, license and checked contrast pairs. For any other saved palette, write down where it came from: creator, link and license. If the license is unknown, use it as a reference only and build your own values.
 2. Read the anchor colors into the OKLCH Color Picker and note each hue, chroma and lightness.
 3. Build a 50 to 900 ramp per hue in Leonardo or Harmony, keeping lightness steps even and chroma inside the sRGB gamut.
 4. Assign roles by step (background, surface, border, solid, text) following the Radix scale guidance.

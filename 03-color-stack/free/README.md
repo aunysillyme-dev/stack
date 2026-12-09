@@ -2,7 +2,7 @@
 
 Free and open-access tools and resources.
 
-Reviewed 2026-12-03 · 17 entries.
+Reviewed 2026-12-03 · 18 entries.
 
 ## Files
 

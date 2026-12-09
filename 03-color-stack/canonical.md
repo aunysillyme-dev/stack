@@ -4,7 +4,7 @@ Curated by @aunysillyme · Reviewed 2026-12-03
 
 Source: https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md
 
-## Core tools (13)
+## Core tools (14)
 
 - **[OKLCH Color Picker & Converter](https://oklch.com):** Pick and convert colors in OKLCH, see which values fall outside sRGB or P3, and copy CSS-ready oklch() values for ramps.
 - **[Leonardo](https://leonardocolor.io/):** Apache-2.0 Adobe tool that generates color scales and full themes from target contrast ratios, with color-blind difference checks.
@@ -15,6 +15,7 @@ Source: https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README
 - **[oklch-skill](https://github.com/jakubkrehel/oklch-skill):** Agent skill for building palettes, ramps and contrast-safe pairs in OKLCH.
 - **[Style Dictionary](https://styledictionary.com/):** Turns one token file into CSS variables, Tailwind, iOS and Android color outputs.
 - **[Flexoki](https://stephango.com/flexoki):** MIT-licensed ink-on-paper palette by Steph Ango: paper and black bases plus eight accents with light and dark values.
+- **[Palettes](https://github.com/aunysillyme-dev/palettes):** Open palette data with hex and OKLCH values, roles, measured contrast pairs and a license for every palette, exported as CSS variables, Tailwind colors and a DESIGN.md for agents.
 - **[Paper Shaders](https://shaders.paper.design/):** Apache-2.0 React WebGL2 shaders for mesh gradients, grain and halftone backgrounds built from your palette.
 - **[W3C contrast minimum guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html):** The 4.5:1 and 3:1 text contrast rules every palette role pair is checked against.
 - **[W3C text-over-image failure F83](https://www.w3.org/WAI/WCAG22/Techniques/failures/F83):** Why text over a gradient is tested at its worst local region, not its average color.
@@ -26,7 +27,7 @@ Source: https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README
 
 Source: https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#saved-palette-to-design-tokens
 
-1. Pick one saved palette and write down where it came from: creator, link and license. If the license is unknown, use it as a reference only and build your own values.
+1. Start from a palette in Palettes, which already records the creator, link, license and checked contrast pairs. For any other saved palette, write down where it came from: creator, link and license. If the license is unknown, use it as a reference only and build your own values.
 2. Read the anchor colors into the OKLCH Color Picker and note each hue, chroma and lightness.
 3. Build a 50 to 900 ramp per hue in Leonardo or Harmony, keeping lightness steps even and chroma inside the sRGB gamut.
 4. Assign roles by step (background, surface, border, solid, text) following the Radix scale guidance.

@@ -49,6 +49,11 @@
       "use": "MIT-licensed ink-on-paper palette by Steph Ango: paper and black bases plus eight accents with light and dark values."
     },
     {
+      "name": "Palettes",
+      "url": "https://github.com/aunysillyme-dev/palettes",
+      "use": "Open palette data with hex and OKLCH values, roles, measured contrast pairs and a license for every palette, exported as CSS variables, Tailwind colors and a DESIGN.md for agents."
+    },
+    {
       "name": "Paper Shaders",
       "url": "https://shaders.paper.design/",
       "use": "Apache-2.0 React WebGL2 shaders for mesh gradients, grain and halftone backgrounds built from your palette."
@@ -74,7 +79,7 @@
       "name": "Saved palette to design tokens",
       "source": "https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#saved-palette-to-design-tokens",
       "steps": [
-        "Pick one saved palette and write down where it came from: creator, link and license. If the license is unknown, use it as a reference only and build your own values.",
+        "Start from a palette in Palettes, which already records the creator, link, license and checked contrast pairs. For any other saved palette, write down where it came from: creator, link and license. If the license is unknown, use it as a reference only and build your own values.",
         "Read the anchor colors into the OKLCH Color Picker and note each hue, chroma and lightness.",
         "Build a 50 to 900 ramp per hue in Leonardo or Harmony, keeping lightness steps even and chroma inside the sRGB gamut.",
         "Assign roles by step (background, surface, border, solid, text) following the Radix scale guidance.",

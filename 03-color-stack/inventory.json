@@ -93,6 +93,16 @@
       "link": "https://stephango.com/flexoki"
     },
     {
+      "name": "Palettes",
+      "type": "Open palette data",
+      "route": "Open palettes",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Licensed palettes with OKLCH values, roles and checked contrast pairs, exported as tokens.",
+      "link": "https://github.com/aunysillyme-dev/palettes"
+    },
+    {
       "name": "Style Dictionary",
       "type": "Token tool",
       "route": "Tokens & handoff",

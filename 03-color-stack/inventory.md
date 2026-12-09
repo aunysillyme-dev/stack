@@ -1,6 +1,6 @@
 # Color stack: full inventory
 
-Plain-text index of all 20 recorded resources in `03-color-stack/inventory.json`.
+Plain-text index of all 21 recorded resources in `03-color-stack/inventory.json`.
 
 Reviewed 2026-12-03 · Source: https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#inventory
 
@@ -19,6 +19,7 @@ Reviewed 2026-12-03 · Source: https://github.com/aunysillyme-dev/stack/blob/mai
 | [Coolors](https://coolors.co) | Palette generators & previews | Color tool | Freemium | `freemium` | Palette generator with image extraction and contrast checker; free tier plus Pro. |
 | [Realtime Colors](https://www.realtimecolors.com/) | Palette generators & previews | Color tool | Free / open access | `free` | Live palette preview on a sample web page with contrast checks. |
 | [Flexoki](https://stephango.com/flexoki) | Open palettes | Open palette | Free / open access | `free` | MIT ink-on-paper palette by Steph Ango with light and dark accent values. |
+| [Palettes](https://github.com/aunysillyme-dev/palettes) | Open palettes | Open palette data | Free / open access | `free` | Licensed palettes with OKLCH values, roles and checked contrast pairs, exported as tokens. |
 | [Style Dictionary](https://styledictionary.com/) | Tokens & handoff | Token tool | Free / open access | `free` | Builds one token source into CSS, Tailwind and native color outputs. |
 | [GradientDeck UI](https://ui.gradientdeck.com/) | Tokens & handoff | DESIGN.md collection | Free / open access | `free` | No-signup directory of DESIGN.md token and rule files from real sites. |
 | [Paper Shaders](https://shaders.paper.design/) | Gradients & shaders | Shader library | Free / open access | `free` | Apache-2.0 React WebGL2 shaders including mesh gradients, grain and halftone. |
