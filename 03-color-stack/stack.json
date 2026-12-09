@@ -1,0 +1,9 @@
+{
+  "id": "03-color-stack",
+  "title": "Color",
+  "status": "published",
+  "guide": null,
+  "canonical": "canonical.json",
+  "inventory": "inventory.json",
+  "community": "community/"
+}

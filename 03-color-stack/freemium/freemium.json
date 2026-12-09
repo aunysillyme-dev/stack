@@ -1,0 +1,27 @@
+{
+  "tier": "freemium",
+  "source": "https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#inventory",
+  "reviewed": "2026-12-03",
+  "entries": [
+    {
+      "name": "Coolors",
+      "type": "Color tool",
+      "route": "Palette generators & previews",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Palette generator with image extraction and contrast checker; free tier plus Pro.",
+      "link": "https://coolors.co"
+    },
+    {
+      "name": "ShaderGradient",
+      "type": "Shader tool",
+      "route": "Gradients & shaders",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Animated 3D WebGL gradient designer with React export and Pro options.",
+      "link": "https://www.shadergradient.co/"
+    }
+  ]
+}
