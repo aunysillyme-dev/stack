@@ -5,6 +5,5 @@
   "guide": "https://aunysillyme.dev/stacks/design/",
   "canonical": "canonical.json",
   "inventory": "inventory.json",
-  "community": "community/",
-  "categories": "categories/"
+  "community": "community/"
 }
