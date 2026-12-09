@@ -1,6 +1,6 @@
 # Stack
 
-> Stack is a growing directory of AI stacks for anything people build with AI: curated tools, models and workflows as open JSON. Video and design are the first two live stacks, compute and more are coming, and anyone can propose a new stack.
+> Stack is a growing directory of AI stacks for anything people build with AI: curated tools, models and workflows as open JSON. Video, design and color are the live stacks, compute and more are coming, and anyone can propose a new stack.
 
 Browse the Markdown and JSON directly on GitHub or in a local checkout.
 
@@ -13,13 +13,15 @@ Browse the Markdown and JSON directly on GitHub or in a local checkout.
 - [Design stack](https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md): Core design tools, step-by-step workflows and 13-category resource inventory.
 - [Design inventory (plain text)](https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/inventory.md): Full 291-entry table plus `free/`, `freemium/`, and `premium/` subfolders.
 - [Video stack (plain text)](https://github.com/aunysillyme-dev/stack/blob/main/02-video-stack/inventory.md): Video I2V model inventory plus `free/`, `freemium/`, and `premium/` subfolders.
+- [Color stack](https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md): OKLCH ramps, role tokens, contrast checks and gradient workflows, plus a 20-entry inventory with `free/`, `freemium/`, and `premium/` subfolders.
 - [Contributing](https://github.com/aunysillyme-dev/stack/blob/main/CONTRIBUTING.md): Workflow format, author credit and certification process.
 
 ## Reference
 
-- [Category catalog](https://raw.githubusercontent.com/aunysillyme-dev/stack/main/catalog.json): Numbered top-level stack folders (`01-design-stack`, `02-video-stack`).
+- [Category catalog](https://raw.githubusercontent.com/aunysillyme-dev/stack/main/catalog.json): Numbered top-level stack folders (`01-design-stack`, `02-video-stack`, `03-color-stack`).
 - [Design metadata](https://raw.githubusercontent.com/aunysillyme-dev/stack/main/01-design-stack/stack.json): Paths for curated design tools, workflows, resource inventory and community entries.
 - [Video metadata](https://raw.githubusercontent.com/aunysillyme-dev/stack/main/02-video-stack/stack.json): Paths for curated video workflows, model inventory and community entries.
+- [Color metadata](https://raw.githubusercontent.com/aunysillyme-dev/stack/main/03-color-stack/stack.json): Paths for curated color tools, workflows, resource inventory and community entries.
 - [Workflow template](https://raw.githubusercontent.com/aunysillyme-dev/stack/main/templates/workflow.json): Fields for a new community submission.
 - [License coverage](https://github.com/aunysillyme-dev/stack/blob/main/LICENSE.md): Terms for editorial data, original descriptions, scripts and GitHub Actions configuration.
 - [Contributor certification](https://github.com/aunysillyme-dev/stack/blob/main/CONTRIBUTOR-CERTIFICATION.md): How to confirm the right to submit a pull request under the repository licenses.

@@ -1,0 +1,216 @@
+{
+  "source": "https://github.com/aunysillyme-dev/stack/blob/main/03-color-stack/README.md#inventory",
+  "reviewed": "2026-12-03",
+  "entries": [
+    {
+      "name": "OKLCH Color Picker & Converter",
+      "type": "Color tool",
+      "route": "OKLCH & scales",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Open-source OKLCH and LCH picker and converter with gamut warnings.",
+      "link": "https://oklch.com"
+    },
+    {
+      "name": "Leonardo",
+      "type": "Color tool",
+      "route": "OKLCH & scales",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Apache-2.0 contrast-ratio-based scale and theme generator from Adobe.",
+      "link": "https://leonardocolor.io/"
+    },
+    {
+      "name": "Harmony",
+      "type": "Figma plugin",
+      "route": "OKLCH & scales",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Evil Martians plugin for consistent UI shades with contrast control and P3.",
+      "link": "https://evilmartians.com/opensource/harmony"
+    },
+    {
+      "name": "oklch-skill",
+      "type": "Agent skill",
+      "route": "OKLCH & scales",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Agent skill for OKLCH palettes, ramps and contrast.",
+      "link": "https://github.com/jakubkrehel/oklch-skill"
+    },
+    {
+      "name": "Radix color scale",
+      "type": "Reference",
+      "route": "OKLCH & scales",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "What each step of a 12-step UI color scale is for.",
+      "link": "https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale"
+    },
+    {
+      "name": "Carbon color overview",
+      "type": "Reference",
+      "route": "OKLCH & scales",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "IBM Carbon color token architecture and accessible surface pairing.",
+      "link": "https://www.carbondesignsystem.com/building-blocks/foundations/color/overview"
+    },
+    {
+      "name": "Coolors",
+      "type": "Color tool",
+      "route": "Palette generators & previews",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Palette generator with image extraction and contrast checker; free tier plus Pro.",
+      "link": "https://coolors.co"
+    },
+    {
+      "name": "Realtime Colors",
+      "type": "Color tool",
+      "route": "Palette generators & previews",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Live palette preview on a sample web page with contrast checks.",
+      "link": "https://www.realtimecolors.com/"
+    },
+    {
+      "name": "Flexoki",
+      "type": "Open palette",
+      "route": "Open palettes",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT ink-on-paper palette by Steph Ango with light and dark accent values.",
+      "link": "https://stephango.com/flexoki"
+    },
+    {
+      "name": "Palettes",
+      "type": "Open palette data",
+      "route": "Open palettes",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Licensed palettes with OKLCH values, roles and checked contrast pairs, exported as tokens.",
+      "link": "https://github.com/aunysillyme-dev/palettes"
+    },
+    {
+      "name": "Style Dictionary",
+      "type": "Token tool",
+      "route": "Tokens & handoff",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Builds one token source into CSS, Tailwind and native color outputs.",
+      "link": "https://styledictionary.com/"
+    },
+    {
+      "name": "GradientDeck UI",
+      "type": "DESIGN.md collection",
+      "route": "Tokens & handoff",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "No-signup directory of DESIGN.md token and rule files from real sites.",
+      "link": "https://ui.gradientdeck.com/"
+    },
+    {
+      "name": "Paper Shaders",
+      "type": "Shader library",
+      "route": "Gradients & shaders",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Apache-2.0 React WebGL2 shaders including mesh gradients, grain and halftone.",
+      "link": "https://shaders.paper.design/"
+    },
+    {
+      "name": "ShaderGradient",
+      "type": "Shader tool",
+      "route": "Gradients & shaders",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Animated 3D WebGL gradient designer with React export and Pro options.",
+      "link": "https://www.shadergradient.co/"
+    },
+    {
+      "name": "Grainient Supply",
+      "type": "Gradient & texture pack",
+      "route": "Gradients & shaders",
+      "status": "Paid / paywalled",
+      "cost_class": "paid",
+      "model_id": "",
+      "notes": "Commercial pack of animated gradients and grainy textures.",
+      "link": "https://grainient.supply/"
+    },
+    {
+      "name": "W3C contrast minimum guidance",
+      "type": "Standard",
+      "route": "Contrast & accessibility",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "WCAG 2.2 4.5:1 and 3:1 text contrast minimums.",
+      "link": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+    },
+    {
+      "name": "W3C non-text contrast guidance",
+      "type": "Standard",
+      "route": "Contrast & accessibility",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "WCAG 2.2 3:1 contrast for controls and meaningful graphics.",
+      "link": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+    },
+    {
+      "name": "W3C use of color guidance",
+      "type": "Standard",
+      "route": "Contrast & accessibility",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "WCAG 2.2 rule that color is never the only cue.",
+      "link": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color"
+    },
+    {
+      "name": "W3C text-over-image failure F83",
+      "type": "Standard",
+      "route": "Contrast & accessibility",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Low-contrast text over images or gradients as a WCAG failure.",
+      "link": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F83"
+    },
+    {
+      "name": "APCA",
+      "type": "Standard",
+      "route": "Contrast & accessibility",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Perceptual contrast model under evaluation for WCAG 3.",
+      "link": "https://www.w3.org/WAI/GL/task-forces/silver/wiki/APCA"
+    },
+    {
+      "name": "Playwright",
+      "type": "Test tool",
+      "route": "Contrast & accessibility",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Renders palettes on real pages in light and dark for screenshot checks.",
+      "link": "https://github.com/microsoft/playwright"
+    }
+  ]
+}

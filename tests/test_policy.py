@@ -93,8 +93,9 @@ class ScopeTests(unittest.TestCase):
 
 class PublishedStackTests(unittest.TestCase):
     def test_video_and_design_are_published_and_valid(self):
-        self.assertEqual(validator.validate(ROOT), 2)
-        for name in ("01-design-stack", "02-video-stack"):
+        catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+        self.assertEqual(validator.validate(ROOT), len(catalog))
+        for name in ("01-design-stack", "02-video-stack", "03-color-stack"):
             meta = json.loads((ROOT / name / "stack.json").read_text(encoding="utf-8"))
             self.assertEqual(meta["status"], "published")
             self.assertEqual(meta["canonical"], "canonical.json")
