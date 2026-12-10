@@ -143,6 +143,52 @@ def category_outputs(folder: Path, title: str, name: str, inv: dict) -> dict[Pat
     return outputs
 
 
+def root_category_outputs(folder: Path, title: str, inv: dict) -> dict[Path, str]:
+    """One folder per inventory category (route), in first-appearance order, at the stack root.
+
+    Used when stack.json sets "categories": true. The stack README's inventory table is the index.
+    """
+    order: list[str] = []
+    for entry in inv["entries"]:
+        if entry["route"] not in order:
+            order.append(entry["route"])
+    outputs: dict[Path, str] = {}
+    for idx, route in enumerate(order, 1):
+        slug = category_slug(idx, route)
+        entries = [e for e in inv["entries"] if e["route"] == route]
+        paid = sum(1 for e in entries if tier_for(e["cost_class"]) == "premium")
+        cat_obj = {"category": route, "source": inv["source"], "reviewed": inv["reviewed"], "entries": entries}
+        outputs[folder / slug / f"{slug}.json"] = json.dumps(cat_obj, indent=2) + "\n"
+        md = [
+            f"# {title} stack: {route}",
+            "",
+            f"Reviewed {inv['reviewed']} · {len(entries)} entries ({len(entries) - paid} free or freemium, {paid} paid) · Source: {inv['source']}",
+            "",
+        ]
+        for entry in entries:
+            model_note = f" (`{entry['model_id']}`)" if entry.get("model_id") else ""
+            md.append(
+                f"- **[{entry['name']}]({entry['link']})**{model_note}: "
+                f"{entry['type']} | {entry['status']} (`{entry['cost_class']}`): {entry['notes']}"
+            )
+        md.append("")
+        outputs[folder / slug / f"{slug}.md"] = "\n".join(md)
+        outputs[folder / slug / "README.md"] = "\n".join([
+            f"# {title} stack: {route}",
+            "",
+            f"Reviewed {inv['reviewed']} · {len(entries)} entries.",
+            "",
+            "## Files",
+            "",
+            f"- [{slug}.md]({slug}.md): plain-text Markdown list for reading and browsing",
+            f"- [{slug}.json]({slug}.json): structured JSON data for scripts and agents",
+            "- [../README.md#inventory](../README.md#inventory): all categories",
+            "- [../inventory.md](../inventory.md): full stack inventory in Markdown",
+            "",
+        ])
+    return outputs
+
+
 def expected_outputs(root: Path) -> dict[Path, str]:
     names = json.loads((root / "catalog.json").read_text(encoding="utf-8"))
     outputs: dict[Path, str] = {}
@@ -166,7 +212,8 @@ def expected_outputs(root: Path) -> dict[Path, str]:
                 "",
                 f"Reviewed {inv['reviewed']} · Source: {inv['source']}",
                 "",
-                *(["- [Resources by category](categories/README.md)"] if meta.get("categories") else []),
+                *([f"- [Resources by category]({'README.md#inventory' if meta['categories'] is True else 'categories/README.md'})"]
+                  if meta.get("categories") else []),
                 "- [Free resources](free/free.md)",
                 "- [Freemium resources](freemium/freemium.md)",
                 "- [Premium / paid resources](premium/premium.md)",
@@ -186,7 +233,9 @@ def expected_outputs(root: Path) -> dict[Path, str]:
             inv_lines.append("")
             outputs[folder / "inventory.md"] = "\n".join(inv_lines)
 
-            if meta.get("categories"):
+            if meta.get("categories") is True:
+                outputs.update(root_category_outputs(folder, title, inv))
+            elif meta.get("categories"):
                 outputs.update(category_outputs(folder, title, name, inv))
 
             buckets = {tier: [] for tier in TIER_ORDER}
