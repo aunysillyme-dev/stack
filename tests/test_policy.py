@@ -154,8 +154,8 @@ class PublishedStackTests(unittest.TestCase):
         if not meta.get("categories"):
             self.skipTest("01-design-stack/stack.json does not list categories yet")
         inventory = json.loads((ROOT / "01-design-stack/inventory.json").read_text(encoding="utf-8"))
-        base = ROOT / "01-design-stack" / ("" if meta["categories"] is True else "categories")
-        folders = sorted(p for p in base.iterdir() if p.is_dir() and re.fullmatch(r"[0-9]{2}-[a-z0-9-]+", p.name))
+        folders = sorted(p for p in (ROOT / "01-design-stack").iterdir()
+                         if p.is_dir() and re.fullmatch(r"[0-9]{2}-[a-z0-9-]+", p.name))
         routes = {entry["route"] for entry in inventory["entries"]}
         self.assertEqual(len(folders), len(routes))
         links = []

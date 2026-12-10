@@ -4,7 +4,7 @@ Plain-text index of all 291 recorded resources in `01-design-stack/inventory.jso
 
 Reviewed 2026-11-18 · Source: https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#inventory
 
-- [Resources by category](categories/README.md)
+- [Resources by category](README.md#inventory)
 - [Free resources](free/free.md)
 - [Freemium resources](freemium/freemium.md)
 - [Premium / paid resources](premium/premium.md)
