@@ -44,23 +44,23 @@ Auny's curated design tools, step-by-step workflows and 291-entry resource inven
 
 ## Inventory
 
-Every entry in [inventory.json](inventory.json) records its category, access tier (`free`, `freemium` or `paid`), concise notes and official HTTPS source link. Paid and paywalled items stay grouped after free and freemium resources so public builds can exclude paid entries cleanly. Browse them [by category](categories/README.md), one folder per row below. Check current license and pricing terms on each linked site before reusing assets or code.
+Every entry in [inventory.json](inventory.json) records its category, access tier (`free`, `freemium` or `paid`), concise notes and official HTTPS source link. Paid and paywalled items stay grouped after free and freemium resources so public builds can exclude paid entries cleanly. Browse them by category: each row below links its folder. Check current license and pricing terms on each linked site before reusing assets or code.
 
 | Category | Free & freemium | Paid | Total |
 | --- | ---: | ---: | ---: |
-| [01. Agent skills & DESIGN.md](categories/01-agent-skills-and-design-md/README.md) | 26 | 0 | 26 |
-| [02. UI libraries & systems](categories/02-ui-libraries-and-systems/README.md) | 32 | 4 | 36 |
-| [03. Shaders & 3D](categories/03-shaders-and-3d/README.md) | 18 | 3 | 21 |
-| [04. Animation, video & film](categories/04-animation-video-and-film/README.md) | 34 | 2 | 36 |
-| [05. AI image & design generation](categories/05-ai-image-and-design-generation/README.md) | 9 | 2 | 11 |
-| [06. Software, type & colour tools](categories/06-software-type-and-colour-tools/README.md) | 12 | 0 | 12 |
-| [07. Galleries & UI inspiration](categories/07-galleries-and-ui-inspiration/README.md) | 21 | 4 | 25 |
-| [08. Site & craft teardowns](categories/08-site-and-craft-teardowns/README.md) | 28 | 0 | 28 |
-| [09. Identity case studies](categories/09-identity-case-studies/README.md) | 16 | 0 | 16 |
-| [10. Trends & award rules](categories/10-trends-and-award-rules/README.md) | 29 | 1 | 30 |
-| [11. Logo, brand & icons](categories/11-logo-brand-and-icons/README.md) | 22 | 0 | 22 |
-| [12. Tokens, a11y & UX](categories/12-tokens-a11y-and-ux/README.md) | 18 | 0 | 18 |
-| [13. Vector & generative research](categories/13-vector-and-generative-research/README.md) | 10 | 0 | 10 |
+| [01. Agent skills & DESIGN.md](01-agent-skills-and-design-md/README.md) | 26 | 0 | 26 |
+| [02. UI libraries & systems](02-ui-libraries-and-systems/README.md) | 32 | 4 | 36 |
+| [03. Shaders & 3D](03-shaders-and-3d/README.md) | 18 | 3 | 21 |
+| [04. Animation, video & film](04-animation-video-and-film/README.md) | 34 | 2 | 36 |
+| [05. AI image & design generation](05-ai-image-and-design-generation/README.md) | 9 | 2 | 11 |
+| [06. Software, type & colour tools](06-software-type-and-colour-tools/README.md) | 12 | 0 | 12 |
+| [07. Galleries & UI inspiration](07-galleries-and-ui-inspiration/README.md) | 21 | 4 | 25 |
+| [08. Site & craft teardowns](08-site-and-craft-teardowns/README.md) | 28 | 0 | 28 |
+| [09. Identity case studies](09-identity-case-studies/README.md) | 16 | 0 | 16 |
+| [10. Trends & award rules](10-trends-and-award-rules/README.md) | 29 | 1 | 30 |
+| [11. Logo, brand & icons](11-logo-brand-and-icons/README.md) | 22 | 0 | 22 |
+| [12. Tokens, a11y & UX](12-tokens-a11y-and-ux/README.md) | 18 | 0 | 18 |
+| [13. Vector & generative research](13-vector-and-generative-research/README.md) | 10 | 0 | 10 |
 | **Total** | **275** | **16** | **291** |
 
 [Browse community workflows](community/) · [Category metadata](stack.json)

@@ -6,5 +6,5 @@
   "canonical": "canonical.json",
   "inventory": "inventory.json",
   "community": "community/",
-  "categories": "categories/"
+  "categories": true
 }
