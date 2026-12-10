@@ -1,0 +1,307 @@
+{
+  "category": "Trends & award rules",
+  "source": "https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#inventory",
+  "reviewed": "2026-11-18",
+  "entries": [
+    {
+      "name": "Adobe 2026 Creative Trends",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Adobe 2026 annual creative trends forecast across design and visual media.",
+      "link": "https://business.adobe.com/uk/resources/creative-trends-report.html"
+    },
+    {
+      "name": "Adobe Firefly 2025 prompt trends",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Adobe report on aesthetic directions and prompt trends in Firefly.",
+      "link": "https://blog.adobe.com/en/publish/2026/01/08/halftone-nostalgia-more-2025-top-firefly-prompt-trends"
+    },
+    {
+      "name": "Canva design trends",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Canva annual visual design trends report and format breakdown.",
+      "link": "https://www.canva.com/design-trends/"
+    },
+    {
+      "name": "RGD branding trends to stop repeating",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Association of Registered Graphic Designers critique of overused branding tropes.",
+      "link": "https://rgd.ca/articles/2026-top-5-branding-trends-of-2025-we-should-stop-repeating-in-2026"
+    },
+    {
+      "name": "LogoLounge 2026 trend report",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Annual LogoLounge analysis of recurring geometric, typographic and mark trends.",
+      "link": "https://www.logolounge.com/trend/2026-logo-trend-report"
+    },
+    {
+      "name": "2024 Year in Review",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Brand New 2024 year-in-review archive covering notable and debated rebrands.",
+      "link": "https://www.underconsideration.com/brandnew/archives/tag/2024_year_in_review"
+    },
+    {
+      "name": "2025 Year in Review",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Brand New 2025 year-in-review archive covering notable and debated rebrands.",
+      "link": "https://www.underconsideration.com/brandnew/archives/tag/2025_year_in_review"
+    },
+    {
+      "name": "D&AD Awards 4 Black Pencils and Reveals 2026 Global Rankings",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "D&AD 2026 Black Pencil winners and global agency rankings report.",
+      "link": "https://lbbonline.com/news/d-and-ad-black-pencil-winners-and-agency-of-the-year-revealed"
+    },
+    {
+      "name": "D&AD Announces 2025 Pencil Winners",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "D&AD 2025 Pencil winners announcement across design and craft.",
+      "link": "https://lbbonline.com/news/DandAD-Announces-2025-Pencil-Winners"
+    },
+    {
+      "name": "D&AD Awards 2025: Who won what",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Creative Boom breakdown of 2025 D&AD winners and standout projects.",
+      "link": "https://www.creativeboom.com/news/dad-awards-2025-who-won-what/"
+    },
+    {
+      "name": "D&AD announces 2025 winners, including 3 coveted Black Pencils",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Creative Bloq report on 2025 D&AD winners and Black Pencil projects.",
+      "link": "https://www.creativebloq.com/creative-inspiration/d-and-ad-announces-2025-winners-including-3-coveted-black-pencils"
+    },
+    {
+      "name": "Cannes Lions 2026 Winners: Anthropic, KitKat, Apple, and More",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "DesignRush roundup of Cannes Lions 2026 Grand Prix winning work.",
+      "link": "https://news.designrush.com/cannes-lions-2026-grand-prix-winners"
+    },
+    {
+      "name": "The Top 5 Cannes Lions 2025 Winners and Why They Went Big",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Analysis of top Cannes Lions 2025 winning campaigns and creative mechanics.",
+      "link": "https://awards-experts.com/cannes-2025-top5-campaigns/"
+    },
+    {
+      "name": "AKQA wins 22 Cannes Lions including Grand Prix for Design and Glass: The Lion for Change",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "AKQA Cannes Lions wins summary including Grand Prix for Design.",
+      "link": "https://www.akqa.com/news/akqa-wins-22-cannes-lions-including-grand-prix-for-design-and-glass-the-lion/"
+    },
+    {
+      "name": "TDC71 Best of Discipline Winners Announced",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Type Directors Club TDC71 Best of Discipline typography and lettering winners.",
+      "link": "https://tdc.org/news/tdc71-best-of-discipline-winners-announced/"
+    },
+    {
+      "name": "TDC71 Exhibition & Winners Ceremony",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Type Directors Club TDC71 exhibition and awards archive.",
+      "link": "https://tdc.org/event/tdc71-exhibition-winners-ceremony/"
+    },
+    {
+      "name": "R/GA Japan and Fengkun Bai Win Best of Discipline Honors at ADC 104th Annual Awards",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "ADC 104th Annual Awards coverage highlighting Best of Discipline craft winners.",
+      "link": "https://www.brandinginasia.com/r-ga-japan-and-fengkun-bai-win-best-of-discipline-honors-at-adc-104th-annual-awards/"
+    },
+    {
+      "name": "ADC 103 Winners Announced APAC Wins Four Best of Disciplines and 22 Gold Cubes",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "ADC 103rd Annual Awards regional winners and discipline breakdown.",
+      "link": "https://www.brandinginasia.com/adc-103-winners-announced-apac-wins-four-best-of-disciplines-and-22-gold-cubes/"
+    },
+    {
+      "name": "Dizain named European Design Agency of the Year 2026",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "European Design Awards 2026 Agency of the Year coverage.",
+      "link": "https://dutchdesigndaily.com/stories/dizainnamed-european-design-agency-of-the-year-2026/"
+    },
+    {
+      "name": "2026 Winners",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "European Design Awards 2026 official winners database.",
+      "link": "https://awards.europeandesign.org/winners"
+    },
+    {
+      "name": "Annual Review 2025",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Red Dot Design Award annual review of winning identity and communication work.",
+      "link": "https://www.red-dot.org/magazine/annual-review-2025"
+    },
+    {
+      "name": "What are the measures you are taking to safeguard fairness, originality, and trust for the D&AD Impact Awards 2026",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "D&AD 2026 fairness, originality and AI safeguard guidelines.",
+      "link": "https://campaigns.dandad.org/knowledge-base/what-are-the-measures-you-are-taking-to-safeguard-fairness-originality-and-trust-for-the-dad-impact-awards-2026"
+    },
+    {
+      "name": "Entry Kit 2026",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Official D&AD Awards 2026 entry rules, credits and eligibility PDF.",
+      "link": "https://media.dandad.org/documents/Entry_Kit_2026_ENG.pdf"
+    },
+    {
+      "name": "What's New 2026",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Summary of 2026 D&AD category and AI rule updates.",
+      "link": "https://www.dandad.org/awards/d-ad-awards/whats-new"
+    },
+    {
+      "name": "FAQs 2026",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "D&AD 2026 awards FAQ covering credits, authenticity and submission rules.",
+      "link": "https://www.dandad.org/awards/d-ad-awards/faqs"
+    },
+    {
+      "name": "AI & Creativity Report 2026",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "D&AD AI and creativity report covering attribution and industry norms.",
+      "link": "https://www.dandad.org/insights/learning/ai-report-2026"
+    },
+    {
+      "name": "Integrity Standards",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Official Cannes Lions integrity, AI disclosure and verification standards.",
+      "link": "https://www.canneslions.com/awards/awards-support/integrity-standards"
+    },
+    {
+      "name": "Cannes Lions rolls out strict AI disclosure, detection and ethics review for future entries",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Overview of Cannes Lions mandatory AI disclosure and ethics review rules.",
+      "link": "https://bestmediainfo.com/mediainfo/advertising/cannes-lions-rolls-out-strict-ai-disclosure-detection-and-ethics-review-for-future-entries-9449151"
+    },
+    {
+      "name": "Cannes Lions Statement: DM9 Entries",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Official Cannes Lions statement regarding integrity enforcement on 2025 entries.",
+      "link": "https://www.canneslions.com/news/cannes-lions-statement-dm9-entries-into-cannes-lions-2025"
+    },
+    {
+      "name": "These Are the 4 Black Pencil Winners of the 2026 D&AD Awards",
+      "type": "Trends & rules",
+      "route": "Trends & award rules",
+      "status": "Paid / paywalled",
+      "cost_class": "paid",
+      "model_id": "",
+      "notes": "Adweek coverage of the four 2026 D&AD Black Pencil winners.",
+      "link": "https://www.adweek.com/creativity/these-are-the-4-black-pencil-winners-of-the-2026-dad-awards/"
+    }
+  ]
+}

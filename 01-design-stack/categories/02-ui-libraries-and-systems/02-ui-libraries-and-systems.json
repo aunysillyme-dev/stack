@@ -1,0 +1,367 @@
+{
+  "category": "UI libraries & systems",
+  "source": "https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#inventory",
+  "reviewed": "2026-11-18",
+  "entries": [
+    {
+      "name": "React Bits",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Animated React components.",
+      "link": "https://reactbits.dev"
+    },
+    {
+      "name": "Magic UI",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Animated UI components for React and Tailwind.",
+      "link": "https://magicui.design"
+    },
+    {
+      "name": "Uiverse",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Community UI elements in CSS and Tailwind.",
+      "link": "https://uiverse.io"
+    },
+    {
+      "name": "21st.dev",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Community React component registry.",
+      "link": "https://21st.dev"
+    },
+    {
+      "name": "IBM Carbon",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "IBM's open design system.",
+      "link": "https://carbondesignsystem.com"
+    },
+    {
+      "name": "Atlassian Design System",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Atlassian's design system.",
+      "link": "https://atlassian.design"
+    },
+    {
+      "name": "IBM Design Language",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "IBM Design Language guides, downloads and visual resources.",
+      "link": "https://www.ibm.com/design/language/resources"
+    },
+    {
+      "name": "elaya.design",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Design engineering tools, templates and visual resources.",
+      "link": "https://elaya.design/"
+    },
+    {
+      "name": "transitions.dev",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "44+ copy-paste UI transitions and 30+ interactive components, also as a skill and MCP.",
+      "link": "https://transitions.dev"
+    },
+    {
+      "name": "Bencho",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Live, editable React UI blocks and micro-interactions you can copy into projects.",
+      "link": "https://bencho.dev"
+    },
+    {
+      "name": "shadcn/ui",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT copy-paste React and Tailwind component primitives built on accessible headless patterns.",
+      "link": "https://ui.shadcn.com/"
+    },
+    {
+      "name": "Radix UI Primitives",
+      "type": "UI primitives",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT unstyled, accessible React UI primitives for dialogs, popovers, menus and tabs.",
+      "link": "https://www.radix-ui.com/primitives"
+    },
+    {
+      "name": "Tailwind CSS",
+      "type": "CSS framework",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT utility-first CSS framework for rapid layout, tokens and responsive styling.",
+      "link": "https://tailwindcss.com/"
+    },
+    {
+      "name": "Storybook",
+      "type": "UI workbench",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT frontend workshop for building, documenting and testing UI components in isolation.",
+      "link": "https://storybook.js.org/"
+    },
+    {
+      "name": "Astryx",
+      "type": "Design system",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT customizable React 19 and StyleX design system from Meta with CLI and MCP support.",
+      "link": "https://astryx.atmeta.com/"
+    },
+    {
+      "name": "Obsidian UI",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT animated React, Tailwind, Motion, GSAP and WebGL UI component collection.",
+      "link": "https://obsidianui.dev/"
+    },
+    {
+      "name": "affectUI",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Single-file zero-dependency React components, blocks and animations for SaaS and AI apps.",
+      "link": "https://affectui.com/"
+    },
+    {
+      "name": "Arc UI",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Animated React and Next.js blocks with CLI and MCP install plus Pro templates.",
+      "link": "https://uiarc.dev/"
+    },
+    {
+      "name": "Detent",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Product and AI-interface UI blocks (free subset plus full Pro library).",
+      "link": "https://detentui.com/"
+    },
+    {
+      "name": "BoardUI",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "MIT React and Tailwind dashboard components and Recharts cards with optional paid Pro pack.",
+      "link": "https://boardui.com/"
+    },
+    {
+      "name": "Aceternity UI",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "100+ free animated Next.js/Tailwind components with optional paid Pro templates.",
+      "link": "https://ui.aceternity.com/"
+    },
+    {
+      "name": "Snapblocks",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Scroll-driven cinematic React components with copyable code and paid tiers.",
+      "link": "https://snapblocks.site/"
+    },
+    {
+      "name": "Animate UI",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Animated React UI primitives; MIT with Commons Clause (check terms before component resale).",
+      "link": "https://animate-ui.com/"
+    },
+    {
+      "name": "Motion Primitives",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT open-source motion primitives and animated UI building blocks for React and Tailwind.",
+      "link": "https://motion-primitives.com/"
+    },
+    {
+      "name": "Lenis",
+      "type": "Scroll engine",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT smooth-scroll engine (about 5.4 KB gzipped) for synchronized web scrolling.",
+      "link": "https://github.com/darkroomengineering/lenis"
+    },
+    {
+      "name": "NumberFlow",
+      "type": "Micro-interaction",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT rolling animated digits component for stats, counters and pricing displays.",
+      "link": "https://number-flow.barvian.me/"
+    },
+    {
+      "name": "Rough Notation",
+      "type": "Micro-interaction",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT hand-drawn SVG underline, circle and bracket annotations powered by RoughJS.",
+      "link": "https://roughnotation.com/"
+    },
+    {
+      "name": "AutoAnimate",
+      "type": "Micro-interaction",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT zero-config DOM insert, remove and reorder transition utility.",
+      "link": "https://auto-animate.formkit.com/"
+    },
+    {
+      "name": "Atropos",
+      "type": "Micro-interaction",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT lightweight touch-friendly 3D parallax hover tilt cards.",
+      "link": "https://atroposjs.com/"
+    },
+    {
+      "name": "Sonner",
+      "type": "UI primitive",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT opinionated stacked toast notification component for React.",
+      "link": "https://sonner.emilkowal.ski/"
+    },
+    {
+      "name": "Vaul",
+      "type": "UI primitive",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT unstyled drawer component for React with gesture-driven snap physics.",
+      "link": "https://github.com/emilkowalski/vaul"
+    },
+    {
+      "name": "cmdk",
+      "type": "UI primitive",
+      "route": "UI libraries & systems",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "MIT fast composable command-menu primitive for React.",
+      "link": "https://cmdk.paco.me/"
+    },
+    {
+      "name": "Scrolltide",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Paid / paywalled",
+      "cost_class": "paid",
+      "model_id": "",
+      "notes": "Scroll-driven web patterns.",
+      "link": "https://scrolltide.co"
+    },
+    {
+      "name": "Mobbin",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Paid / paywalled",
+      "cost_class": "paid",
+      "model_id": "",
+      "notes": "Library of real app screens and flows.",
+      "link": "https://mobbin.com"
+    },
+    {
+      "name": "motionin.design",
+      "type": "UI library",
+      "route": "UI libraries & systems",
+      "status": "Paid / paywalled",
+      "cost_class": "paid",
+      "model_id": "",
+      "notes": "Premium physics and cursor-reactive web sections sold as spec files.",
+      "link": "https://motionin.design"
+    },
+    {
+      "name": "HorizonX",
+      "type": "UI kit & assets",
+      "route": "UI libraries & systems",
+      "status": "Paid / paywalled",
+      "cost_class": "paid",
+      "model_id": "",
+      "notes": "Subscription library of shader backgrounds, mockups, Figma kits and React blocks (free Drops + paid plans).",
+      "link": "https://horizonx.so/"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "category": "Galleries & UI inspiration",
+  "source": "https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#inventory",
+  "reviewed": "2026-11-18",
+  "entries": [
+    {
+      "name": "Awwwards",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Site of the Day and annual web design awards.",
+      "link": "https://www.awwwards.com"
+    },
+    {
+      "name": "CSS Design Awards",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Web design awards and gallery.",
+      "link": "https://www.cssdesignawards.com"
+    },
+    {
+      "name": "D&AD",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Design and advertising awards.",
+      "link": "https://www.dandad.org"
+    },
+    {
+      "name": "Brand New archive",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Identity redesign reviews.",
+      "link": "https://www.underconsideration.com/brandnew/"
+    },
+    {
+      "name": "Pentagram",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Studio portfolio.",
+      "link": "https://www.pentagram.com"
+    },
+    {
+      "name": "Nielsen Norman Group",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Evidence-based UX research.",
+      "link": "https://www.nngroup.com"
+    },
+    {
+      "name": "Land-book",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Landing page inspiration gallery.",
+      "link": "https://land-book.com"
+    },
+    {
+      "name": "Recent Design",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Web design inspiration gallery.",
+      "link": "https://recent.design"
+    },
+    {
+      "name": "Landdding",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Collection of landing page designs.",
+      "link": "https://landdding.com"
+    },
+    {
+      "name": "Godly",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Gallery of award-winning websites.",
+      "link": "https://godly.website"
+    },
+    {
+      "name": "iconly.design",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Icon inspiration library with over 2,400 app, game and web icons.",
+      "link": "https://iconly.design"
+    },
+    {
+      "name": "posts.design",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Collection of social posts from big brands.",
+      "link": "https://posts.design"
+    },
+    {
+      "name": "Footer.design",
+      "type": "Section gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Curated archive of website footer layouts and link architectures.",
+      "link": "https://www.footer.design/"
+    },
+    {
+      "name": "CTA Gallery",
+      "type": "Section gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Curated call-to-action section gallery plus free web layout templates.",
+      "link": "https://www.cta.gallery/"
+    },
+    {
+      "name": "Minimal Gallery",
+      "type": "Design gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Curated showcase of restrained, typographic and minimalist websites.",
+      "link": "https://minimal.gallery/"
+    },
+    {
+      "name": "Devault",
+      "type": "UI inspiration",
+      "route": "Galleries & UI inspiration",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Curated real-world UIs, product flows, gradients and interface evolution timelines.",
+      "link": "https://devault.design/"
+    },
+    {
+      "name": "Refero Styles",
+      "type": "UI system gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Visual design-system and style reference library from shipped web products.",
+      "link": "https://styles.refero.design/"
+    },
+    {
+      "name": "Kombai Selects",
+      "type": "Design gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Daily curated web interface and motion picks paired with buildable examples.",
+      "link": "https://kombai.com/selects"
+    },
+    {
+      "name": "Best Designs on X",
+      "type": "Design feed",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Curated stream of logo, brand and UI design posts shared on X.",
+      "link": "https://bestdesignsonx.com/"
+    },
+    {
+      "name": "Inspora",
+      "type": "Design archive",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Free-to-browse visual inspiration archive (optional account to save boards).",
+      "link": "https://inspora.design/"
+    },
+    {
+      "name": "On.design",
+      "type": "Design gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Community-curated web, graphic and interaction design directory.",
+      "link": "https://on.design/"
+    },
+    {
+      "name": "LogoLounge",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Paid / paywalled",
+      "cost_class": "paid",
+      "model_id": "",
+      "notes": "Logo archive and annual trend report.",
+      "link": "https://www.logolounge.com/"
+    },
+    {
+      "name": "Appllama MCP",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Paid / paywalled",
+      "cost_class": "paid",
+      "model_id": "",
+      "notes": "MCP library of screens, flows, onboarding and paywalls from top-grossing iOS apps.",
+      "link": "https://appllama.io"
+    },
+    {
+      "name": "MotionSites",
+      "type": "Gallery",
+      "route": "Galleries & UI inspiration",
+      "status": "Paid / paywalled",
+      "cost_class": "paid",
+      "model_id": "",
+      "notes": "800+ premium website prompts, 3D sites and motion sections for AI tools.",
+      "link": "https://motionsites.ai"
+    },
+    {
+      "name": "Wonderlist",
+      "type": "Template directory",
+      "route": "Galleries & UI inspiration",
+      "status": "Paid / paywalled",
+      "cost_class": "paid",
+      "model_id": "",
+      "notes": "Commercial catalog of 120+ whole-site Figma design templates ($329+ tiers).",
+      "link": "https://wonderlist.design/"
+    }
+  ]
+}

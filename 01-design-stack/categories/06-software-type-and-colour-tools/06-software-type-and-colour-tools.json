@@ -1,0 +1,127 @@
+{
+  "category": "Software, type & colour tools",
+  "source": "https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md#inventory",
+  "reviewed": "2026-11-18",
+  "entries": [
+    {
+      "name": "Penpot",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Open-source design and prototyping.",
+      "link": "https://github.com/penpot/penpot"
+    },
+    {
+      "name": "Coolors",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Palette generator.",
+      "link": "https://coolors.co"
+    },
+    {
+      "name": "Fontshare",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Free quality fonts.",
+      "link": "https://fontshare.com"
+    },
+    {
+      "name": "SVGO",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "SVG optimiser.",
+      "link": "https://github.com/svg/svgo/releases/tag/v4.0.0"
+    },
+    {
+      "name": "Satori",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Render HTML and CSS to SVG or images.",
+      "link": "https://github.com/vercel/satori"
+    },
+    {
+      "name": "Style Dictionary",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Build design tokens into any platform format.",
+      "link": "https://styledictionary.com/"
+    },
+    {
+      "name": "Playwright",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Browser automation and headless rendering.",
+      "link": "https://github.com/microsoft/playwright"
+    },
+    {
+      "name": "agent-device",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Drive mobile apps and devices from agents.",
+      "link": "https://github.com/callstack/agent-device"
+    },
+    {
+      "name": "Adobe desktop beta apps",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Adobe Creative Cloud desktop beta applications portal.",
+      "link": "https://www.adobe.com/apps/beta-apps/desktop"
+    },
+    {
+      "name": "Adobe App Builder documentation",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Adobe App Builder architecture and extensibility documentation.",
+      "link": "https://developer.adobe.com/app-builder/docs/intro_and_overview/"
+    },
+    {
+      "name": "Paper",
+      "type": "Design tool",
+      "route": "Software, type & colour tools",
+      "status": "Freemium",
+      "cost_class": "freemium",
+      "model_id": "",
+      "notes": "Design canvas built on HTML and CSS that agents read and write through MCP.",
+      "link": "https://paper.design"
+    },
+    {
+      "name": "Realtime Colors",
+      "type": "Color & type tool",
+      "route": "Software, type & colour tools",
+      "status": "Free / open access",
+      "cost_class": "free",
+      "model_id": "",
+      "notes": "Free live contrast, palette and font-scale tester on a sample webpage layout.",
+      "link": "https://www.realtimecolors.com/"
+    }
+  ]
+}
