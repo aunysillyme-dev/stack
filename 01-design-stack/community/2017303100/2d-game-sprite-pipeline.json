@@ -1,0 +1,47 @@
+{
+  "author": "2017303100",
+  "credits": [
+    {
+      "handle": "2017303100",
+      "contribution": "Contributed a 2D indie game sprite sheet and tilemap pipeline workflow using FrameSprite, LibreSprite, Tiled, and Godot"
+    }
+  ],
+  "title": "2D Indie Game Sprite Sheet and Animation Pipeline",
+  "purpose": "Generate consistent transparent 2D character sprite sheets, animations, and tilesets for indie games in Godot or Unity.",
+  "reviewed": "2026-12-10",
+  "inputs": [
+    "Character concept prompt or reference artwork",
+    "Target engine frame dimensions and animation states (idle, walk, jump)",
+    "Tile grid size and palette constraints for level tilesets"
+  ],
+  "tools": [
+    {
+      "name": "FrameSprite",
+      "url": "https://www.framesprite.com/",
+      "access": "Freemium web app with 30 free credits on signup and paid credit packs; includes free client-side sprite tools and tilemap builder"
+    },
+    {
+      "name": "LibreSprite",
+      "url": "https://libresprite.github.io/",
+      "access": "Free and open source (GPL-2.0) desktop pixel art and sprite editor"
+    },
+    {
+      "name": "Tiled",
+      "url": "https://www.mapeditor.org/",
+      "access": "Free and open source (GPL-2.0) 2D level and tilemap editor"
+    },
+    {
+      "name": "Godot Engine",
+      "url": "https://godotengine.org/",
+      "access": "Free and open source (MIT) 2D and 3D game engine"
+    }
+  ],
+  "steps": [
+    "Generate multi-frame character animations or pose sheets in FrameSprite using a text prompt or reference sprite.",
+    "Export transparent PNG sprite sheets or GIF sequences and refine pixel alignment, palette consistency, and frame timing in LibreSprite.",
+    "Assemble modular terrain and props using FrameSprite's tilemap builder or Tiled and export TMX/JSON map data.",
+    "Import the sprite sheets into Godot Engine AnimatedSprite2D (or Unity 2D Sprite Editor) with nearest-neighbor filtering and verify animation loops in a test scene."
+  ],
+  "output": "Engine-ready transparent PNG/GIF sprite sheets, modular tilesets, and verified 2D game animations.",
+  "verification": "Verified FrameSprite export formats (transparent PNG, GIF, sprite sheets, tilemap builder) and free/paid credit terms from official documentation on 2026-12-10, and checked JSON schema against scripts/validate.py."
+}
