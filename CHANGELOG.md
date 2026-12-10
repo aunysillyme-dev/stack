@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Added
 
 - The design stack's 291 resources, split into 13 category folders at the root of `01-design-stack/`, each with Markdown and JSON, linked from the inventory table.
+- The video stack's 28 image-to-video entries, split into 9 access-route folders at the root of `02-video-stack/` (OpenArt 20, one each for the other 8), linked from a new Inventory table in its README.
 - `scripts/sync_tiers.py` can split a stack's inventory into per-category folders, and `scripts/validate.py` checks them, when the stack's `stack.json` sets `"categories": true`; the folders sit at the stack root, beside `free/`, `freemium/` and `premium/`.
 - Release, security, maintainer and credit guidance, plus Scorecard and dependency updates.
 - Validation on pushes to main and a success check for proposals.
