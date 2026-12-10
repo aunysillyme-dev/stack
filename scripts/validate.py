@@ -178,7 +178,19 @@ def category(path):
             require(tier_obj["tier"] == tier and isinstance(tier_obj["entries"], list), f"invalid tier json: {tier_dir}")
             require((tier_dir / f"{tier}.md").is_file() and (tier_dir / f"{tier}.md").stat().st_size > 0, f"missing tier md: {tier_dir}")
             require((tier_dir / "README.md").is_file() and (tier_dir / "README.md").stat().st_size > 0, f"missing tier README.md: {tier_dir}")
-    if "categories" in obj:
+    if obj.get("categories") is True:
+        require(obj["inventory"] is not None, "categories needs an inventory")
+        cats = [p for p in path.iterdir() if re.fullmatch(r"[0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*", p.name)]
+        require(cats, f"categories listed but no category folders: {path}")
+        for cat in cats:
+            require(cat.is_dir(), f"invalid category folder: {cat}")
+            allowed.add(cat.name)
+            require({p.name for p in cat.iterdir()} == {f"{cat.name}.json", f"{cat.name}.md", "README.md"},
+                    f"unexpected category files: {cat}")
+            cat_obj = read(cat / f"{cat.name}.json")
+            fields(cat_obj, "category source reviewed entries")
+            require(isinstance(cat_obj["entries"], list) and cat_obj["entries"], f"empty category: {cat}")
+    elif "categories" in obj:
         require(obj["categories"] == "categories/" and obj["inventory"] is not None,
                 "categories/ needs an inventory")
         allowed.add("categories")
