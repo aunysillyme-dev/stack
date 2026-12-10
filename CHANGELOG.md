@@ -6,6 +6,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Added
 
+- `scripts/sync_tiers.py` can split a stack's inventory into per-category folders, and `scripts/validate.py` checks them, when the stack's `stack.json` lists `categories`.
 - Release, security, maintainer and credit guidance, plus Scorecard and dependency updates.
 - Validation on pushes to main and a success check for proposals.
 

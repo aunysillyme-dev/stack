@@ -149,7 +149,8 @@ def category(path):
     for entry in path.rglob("*"):
         require(not entry.is_symlink(), f"symlink: {entry}")
     obj = read(path / "stack.json")
-    fields(obj, "id title status guide canonical inventory community")
+    fields(obj, "id title status guide canonical inventory community"
+           + (" categories" if "categories" in obj else ""))
     require(obj["id"] == path.name and obj["community"] == "community/", "category paths mismatch")
     string(obj["title"])
     require(obj["status"] in ("planned", "published"), "invalid category status")
@@ -177,6 +178,23 @@ def category(path):
             require(tier_obj["tier"] == tier and isinstance(tier_obj["entries"], list), f"invalid tier json: {tier_dir}")
             require((tier_dir / f"{tier}.md").is_file() and (tier_dir / f"{tier}.md").stat().st_size > 0, f"missing tier md: {tier_dir}")
             require((tier_dir / "README.md").is_file() and (tier_dir / "README.md").stat().st_size > 0, f"missing tier README.md: {tier_dir}")
+    if "categories" in obj:
+        require(obj["categories"] == "categories/" and obj["inventory"] is not None,
+                "categories/ needs an inventory")
+        allowed.add("categories")
+        cats = path / "categories"
+        require((cats / "README.md").is_file() and (cats / "README.md").stat().st_size > 0,
+                f"missing categories README.md: {cats}")
+        for cat in cats.iterdir():
+            if cat.name == "README.md":
+                continue
+            require(cat.is_dir() and re.fullmatch(r"[0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*", cat.name),
+                    f"invalid category folder: {cat}")
+            require({p.name for p in cat.iterdir()} == {f"{cat.name}.json", f"{cat.name}.md", "README.md"},
+                    f"unexpected category files: {cat}")
+            cat_obj = read(cat / f"{cat.name}.json")
+            fields(cat_obj, "category source reviewed entries")
+            require(isinstance(cat_obj["entries"], list) and cat_obj["entries"], f"empty category: {cat}")
     require({p.name for p in path.iterdir()} == allowed, f"unexpected or missing category files: {path}")
     for author in (path / "community").iterdir():
         if author.name == "README.md" and author.is_file():

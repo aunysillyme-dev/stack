@@ -148,6 +148,21 @@ class PublishedStackTests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stderr + result.stdout)
 
+    def test_design_categories_cover_the_inventory_once(self):
+        meta = json.loads((ROOT / "01-design-stack/stack.json").read_text(encoding="utf-8"))
+        if not meta.get("categories"):
+            self.skipTest("01-design-stack/stack.json does not list categories yet")
+        inventory = json.loads((ROOT / "01-design-stack/inventory.json").read_text(encoding="utf-8"))
+        folders = sorted(p for p in (ROOT / "01-design-stack/categories").iterdir() if p.is_dir())
+        routes = {entry["route"] for entry in inventory["entries"]}
+        self.assertEqual(len(folders), len(routes))
+        links = []
+        for folder in folders:
+            data = json.loads((folder / f"{folder.name}.json").read_text(encoding="utf-8"))
+            self.assertTrue(all(e["route"] == data["category"] for e in data["entries"]))
+            links += [e["link"] for e in data["entries"]]
+        self.assertEqual(sorted(links), sorted(e["link"] for e in inventory["entries"]))
+
 
 if __name__ == "__main__":
     unittest.main()
