@@ -1,0 +1,17 @@
+{
+  "category": "Firefly",
+  "source": "https://aunysillyme.dev/stacks/video/i2v-model-inventory.csv",
+  "reviewed": "2026-11-18",
+  "entries": [
+    {
+      "name": "Adobe Firefly Video",
+      "type": "Model",
+      "route": "Firefly",
+      "status": "Live in stack",
+      "cost_class": "subscription",
+      "model_id": "",
+      "notes": "First/last frame supported; account controls vary",
+      "link": "https://firefly.adobe.com/"
+    }
+  ]
+}

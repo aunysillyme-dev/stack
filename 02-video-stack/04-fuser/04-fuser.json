@@ -1,0 +1,17 @@
+{
+  "category": "Fuser",
+  "source": "https://aunysillyme.dev/stacks/video/i2v-model-inventory.csv",
+  "reviewed": "2026-11-18",
+  "entries": [
+    {
+      "name": "Fuser",
+      "type": "Platform",
+      "route": "Fuser",
+      "status": "Live in stack",
+      "cost_class": "metered",
+      "model_id": "",
+      "notes": "Node-based multi-model workspace",
+      "link": "https://app.fuser.studio/"
+    }
+  ]
+}
