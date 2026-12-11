@@ -6,5 +6,6 @@
   "canonical": "canonical.json",
   "inventory": "inventory.json",
   "community": "community/",
-  "categories": true
+  "categories": true,
+  "category_label": "access route"
 }
