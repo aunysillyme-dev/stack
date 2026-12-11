@@ -4,7 +4,7 @@ Plain-text index of all 28 recorded resources in `02-video-stack/inventory.json`
 
 Reviewed 2026-11-18 · Source: https://aunysillyme.dev/stacks/video/i2v-model-inventory.csv
 
-- [Resources by category](README.md#inventory)
+- [Resources by access route](README.md#inventory)
 - [Free resources](free/free.md)
 - [Freemium resources](freemium/freemium.md)
 - [Premium / paid resources](premium/premium.md)
