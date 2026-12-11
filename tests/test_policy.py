@@ -142,6 +142,28 @@ class PublishedStackTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validator.category(root / "01-design-stack")
 
+    def test_category_label_needs_categories_and_lowercase_words(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "repo"
+            shutil.copytree(ROOT, root, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+            stack_path = root / "02-video-stack/stack.json"
+            meta = json.loads(stack_path.read_text(encoding="utf-8"))
+            meta["category_label"] = "access route"
+            stack_path.write_text(json.dumps(meta), encoding="utf-8")
+            validator.category(root / "02-video-stack")
+            for bad in ("Access Route", "", 3):
+                meta["category_label"] = bad
+                stack_path.write_text(json.dumps(meta), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "category_label"):
+                    validator.category(root / "02-video-stack")
+            design_path = root / "01-design-stack/stack.json"
+            design = json.loads(design_path.read_text(encoding="utf-8"))
+            del design["categories"]
+            design["category_label"] = "category"
+            design_path.write_text(json.dumps(design), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "category_label"):
+                validator.category(root / "01-design-stack")
+
     def test_tier_and_markdown_sync_is_current(self):
         result = subprocess.run(
             [sys.executable, "-I", str(ROOT / "scripts/sync_tiers.py"), "--check", str(ROOT)],

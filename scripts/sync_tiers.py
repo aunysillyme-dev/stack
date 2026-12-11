@@ -86,7 +86,15 @@ def category_slug(index: int, route: str) -> str:
     return f"{index:02d}-{words}"
 
 
-def category_outputs(folder: Path, title: str, inv: dict) -> dict[Path, str]:
+def plural(noun: str) -> str:
+    return noun[:-1] + "ies" if noun.endswith("y") else noun + "s"
+
+
+def counted(n: int, noun: str) -> str:
+    return f"{n} {noun if n == 1 else plural(noun)}"
+
+
+def category_outputs(folder: Path, title: str, inv: dict, label: str | None = None) -> dict[Path, str]:
     """One folder per inventory category (route), in first-appearance order, at the stack root.
 
     The stack README's inventory table is the index: one row per folder.
@@ -100,12 +108,15 @@ def category_outputs(folder: Path, title: str, inv: dict) -> dict[Path, str]:
         slug = category_slug(idx, route)
         entries = [e for e in inv["entries"] if e["route"] == route]
         paid = sum(1 for e in entries if tier_for(e["cost_class"]) == "premium")
+        # Without a category_label, keep the original wording byte for byte.
+        entries_text = counted(len(entries), "entry") if label else f"{len(entries)} entries"
+        all_text = plural(label) if label else "categories"
         cat_obj = {"category": route, "source": inv["source"], "reviewed": inv["reviewed"], "entries": entries}
         outputs[folder / slug / f"{slug}.json"] = json.dumps(cat_obj, indent=2) + "\n"
         md = [
             f"# {title} stack: {route}",
             "",
-            f"Reviewed {inv['reviewed']} · {len(entries)} entries ({len(entries) - paid} free or freemium, {paid} paid) · Source: {inv['source']}",
+            f"Reviewed {inv['reviewed']} · {entries_text} ({len(entries) - paid} free or freemium, {paid} paid) · Source: {inv['source']}",
             "",
         ]
         for entry in entries:
@@ -119,13 +130,13 @@ def category_outputs(folder: Path, title: str, inv: dict) -> dict[Path, str]:
         outputs[folder / slug / "README.md"] = "\n".join([
             f"# {title} stack: {route}",
             "",
-            f"Reviewed {inv['reviewed']} · {len(entries)} entries.",
+            f"Reviewed {inv['reviewed']} · {entries_text}.",
             "",
             "## Files",
             "",
             f"- [{slug}.md]({slug}.md): plain-text Markdown list for reading and browsing",
             f"- [{slug}.json]({slug}.json): structured JSON data for scripts and agents",
-            "- [../README.md#inventory](../README.md#inventory): all categories",
+            f"- [../README.md#inventory](../README.md#inventory): all {all_text}",
             "- [../inventory.md](../inventory.md): full stack inventory in Markdown",
             "",
         ])
@@ -155,7 +166,8 @@ def expected_outputs(root: Path) -> dict[Path, str]:
                 "",
                 f"Reviewed {inv['reviewed']} · Source: {inv['source']}",
                 "",
-                *(["- [Resources by category](README.md#inventory)"] if meta.get("categories") else []),
+                *([f"- [Resources by {meta.get('category_label', 'category')}](README.md#inventory)"]
+                  if meta.get("categories") else []),
                 "- [Free resources](free/free.md)",
                 "- [Freemium resources](freemium/freemium.md)",
                 "- [Premium / paid resources](premium/premium.md)",
@@ -176,7 +188,7 @@ def expected_outputs(root: Path) -> dict[Path, str]:
             outputs[folder / "inventory.md"] = "\n".join(inv_lines)
 
             if meta.get("categories"):
-                outputs.update(category_outputs(folder, title, inv))
+                outputs.update(category_outputs(folder, title, inv, meta.get("category_label")))
 
             buckets = {tier: [] for tier in TIER_ORDER}
             for entry in entries:

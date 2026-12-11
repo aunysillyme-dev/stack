@@ -150,7 +150,12 @@ def category(path):
         require(not entry.is_symlink(), f"symlink: {entry}")
     obj = read(path / "stack.json")
     fields(obj, "id title status guide canonical inventory community"
-           + (" categories" if "categories" in obj else ""))
+           + (" categories" if "categories" in obj else "")
+           + (" category_label" if "category_label" in obj else ""))
+    if "category_label" in obj:
+        require("categories" in obj and isinstance(obj["category_label"], str)
+                and re.fullmatch(r"[a-z]+(?: [a-z]+)*", obj["category_label"]),
+                "category_label must be lowercase words and needs categories")
     require(obj["id"] == path.name and obj["community"] == "community/", "category paths mismatch")
     string(obj["title"])
     require(obj["status"] in ("planned", "published"), "invalid category status")
