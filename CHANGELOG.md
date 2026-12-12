@@ -4,8 +4,11 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-12
+
 ### Added
 
+- `03-color-stack`: color tools and workflows, with the open Palettes data repo as its guide.
 - The design stack's 291 resources, split into 13 category folders at the root of `01-design-stack/`, each with Markdown and JSON, linked from the inventory table.
 - The video stack's 28 image-to-video entries, split into 9 access-route folders at the root of `02-video-stack/` (OpenArt 20, one each for the other 8), linked from a new Inventory table in its README.
 - `stack.json` may set `category_label` (the video stack uses `access route`) to word the generated category files, which now say "1 entry" for single-entry folders.
@@ -25,5 +28,6 @@ All notable changes to this project are documented here. The format follows [Kee
 - Added contributor rights certification and improved the collection guide.
 - Moved Video and Design collections to the repository root.
 
-[Unreleased]: https://github.com/aunysillyme-dev/stack/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/aunysillyme-dev/stack/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/aunysillyme-dev/stack/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/aunysillyme-dev/stack/compare/6558cd5...v0.1.0
