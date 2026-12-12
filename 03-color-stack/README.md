@@ -2,6 +2,8 @@
 
 Tools and workflows for turning colors into working palettes: OKLCH ramps, role tokens, contrast-safe pairs, gradients people can read text on, and palette rules an agent can follow.
 
+[Read Auny's Color Stack guide](https://aunysillyme.dev/stacks/color/) for the web directory and workflow overview.
+
 - **Core tools and workflows:** [canonical.md](canonical.md) (plain text) · [canonical.json](canonical.json)
 - **Full resource inventory (21):** [inventory.md](inventory.md) (plain text) · [inventory.json](inventory.json)
 - **Resources by tier:** [free/](free/free.md) (`18`, [JSON](free/free.json)) · [freemium/](freemium/freemium.md) (`2`, [JSON](freemium/freemium.json)) · [premium/](premium/premium.md) (`1`, [JSON](premium/premium.json))
