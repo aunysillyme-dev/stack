@@ -10,6 +10,7 @@ Browse the Markdown and JSON directly on GitHub or in a local checkout.
 - [Published guides](https://aunysillyme.dev/stacks/): The separately maintained guide directory.
 - [Video guide](https://aunysillyme.dev/stacks/video/): Read the illustrated workflows and model comparison.
 - [Design guide](https://aunysillyme.dev/stacks/design/): Core design tools, step-by-step workflows and searchable free/freemium inventory.
+- [Color guide](https://aunysillyme.dev/stacks/color/): Core color tools, step-by-step workflows and searchable inventory.
 - [Design stack](https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/README.md): Core design tools, step-by-step workflows and 13-category resource inventory.
 - [Design inventory (plain text)](https://github.com/aunysillyme-dev/stack/blob/main/01-design-stack/inventory.md): Full 291-entry table plus `free/`, `freemium/`, and `premium/` subfolders.
 - [Video stack (plain text)](https://github.com/aunysillyme-dev/stack/blob/main/02-video-stack/inventory.md): Video I2V model inventory plus `free/`, `freemium/`, and `premium/` subfolders.
