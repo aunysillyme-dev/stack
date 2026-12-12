@@ -155,4 +155,5 @@ For agents: start with [AGENTS.md](AGENTS.md) and [llms.txt](llms.txt).
 
 - [@aunysillyme](https://github.com/aunysillyme): Curated the [Video tools and workflows](02-video-stack/canonical.json), including the production pipeline and creative techniques.
 - [@aunysillyme](https://github.com/aunysillyme): Curated the [Design tools and workflows](01-design-stack/canonical.json) and the [design resource inventory](01-design-stack/inventory.json).
+- [@2017303100](https://github.com/2017303100): Contributed a 2D indie game sprite sheet and tilemap pipeline workflow using FrameSprite, LibreSprite, Tiled, and Godot ([workflow](01-design-stack/community/2017303100/2d-game-sprite-pipeline.json)).
 <!-- credits:end -->
