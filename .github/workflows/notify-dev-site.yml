@@ -1,0 +1,28 @@
+# SPDX-FileCopyrightText: Auny LLC and contributors
+# SPDX-License-Identifier: MIT
+name: Notify aunysillyme.dev
+
+on:
+  release:
+    types: [published]
+  push:
+    tags: ['v*', '*-v*']
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  notify:
+    if: github.event.deleted != true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Request a refresh of the registered stack guides
+        shell: bash
+        env:
+          DEV_SITE_DEPLOY_HOOK: ${{ secrets.DEV_SITE_DEPLOY_HOOK }}
+        run: |
+          : "${DEV_SITE_DEPLOY_HOOK:?Configure the dev site release hook}"
+          printf 'url = "%s"\n' "$DEV_SITE_DEPLOY_HOOK" |
+            curl --config - --proto '=https' --tlsv1.2 --fail --silent --show-error \
+              --output /dev/null --retry 3 --max-time 30 --request POST
