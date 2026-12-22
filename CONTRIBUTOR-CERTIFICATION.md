@@ -2,6 +2,8 @@
 
 When you submit a pull request to this repository, tick the checkbox on the first line of the PR template from your own GitHub account. You can do this in GitHub’s web editor. A Git sign-off, public email address or separate agreement is unnecessary.
 
+The first-line checkbox is optional only for pull requests opened by the project owner (@aunysillyme) in `aunysillyme-dev/stack`. The same rights, source and credit requirements apply to those changes.
+
 > I certify under Stack Contributor Certification v1 that I may submit this contribution under the applicable repository licenses.
 
 **What you certify.** You created the material you are submitting or have permission to submit it under the applicable terms in [LICENSE.md](LICENSE.md). Original workflow descriptions and structured editorial data use CC BY 4.0. Validation scripts and workflow configuration use MIT. Identify any third-party material, its source, license, required attribution and applicable restrictions. A link to an external resource grants no rights in that resource. If the terms for a file or component are unclear, resolve them with a maintainer before merge.
