@@ -54,6 +54,34 @@ class CertificationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             certification.check(self.pr, "12", "")
 
+    def test_owner_checkbox_exception_is_scoped_to_stack(self):
+        owner = {"__typename": "User", "databaseId": 126729345}
+        blank = dict(self.pr, author=owner, body="- [ ] " + certification.STATEMENT)
+        env = {"GITHUB_REPOSITORY": "aunysillyme-dev/stack", "PR_NUMBER": "12",
+               "PR_HEAD_SHA": self.head, "PR_AUTHOR_ID": str(owner["databaseId"])}
+        with patch.dict(os.environ, env), patch("subprocess.check_output") as api:
+            api.return_value = json.dumps({"data": {"repository": {"pullRequest": blank}}}).encode()
+            certification.main()
+            with patch.dict(os.environ, GITHUB_REPOSITORY="someone/stack"), self.assertRaisesRegex(ValueError, "first line"):
+                certification.main()
+            for changes, message in (
+                ({"headRefOid": "old"}, "current head"),
+                ({"author": self.author}, "submitting GitHub user"),
+                ({"author": {"__typename": "Bot"}}, "submitting GitHub user"),
+                ({"editor": self.author}, "owner must personally review"),
+                ({"editor": None, "lastEditedAt": "date"}, "owner must personally review"),
+            ):
+                pr = {**blank, **changes}
+                api.return_value = json.dumps({"data": {"repository": {"pullRequest": pr}}}).encode()
+                with self.subTest(changes=changes), self.assertRaisesRegex(ValueError, message):
+                    certification.main()
+
+    def test_owner_edit_does_not_exempt_another_author(self):
+        with patch.dict(os.environ, GITHUB_REPOSITORY="aunysillyme-dev/stack"):
+            for editor in (None, {"__typename": "User", "databaseId": 126729345}):
+                with self.subTest(editor=editor), self.assertRaises(ValueError):
+                    self.check(body="", editor=editor)
+
     def test_template_matches_policy_and_checker(self):
         first_line = (ROOT / ".github/pull_request_template.md").read_text().splitlines()[0]
         self.assertEqual(first_line, self.line.replace("[x]", "[ ]"))

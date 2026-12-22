@@ -6,6 +6,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- Stack now exempts its project owner from the pull request certification checkbox. The account, revision and rights checks still apply.
 - The color stack's guide links point to its new page at https://aunysillyme.dev/stacks/color/.
 
 ## [0.2.0] - 2026-12-12

@@ -1,6 +1,6 @@
 - [ ] I certify under Stack Contributor Certification v1 that I may submit this contribution under the applicable repository licenses.
 
-Read [the certification](https://github.com/aunysillyme-dev/stack/blob/main/CONTRIBUTOR-CERTIFICATION.md) and check the first line yourself if it is accurate. Keep that line first.
+Read [the certification](https://github.com/aunysillyme-dev/stack/blob/main/CONTRIBUTOR-CERTIFICATION.md) and check the first line yourself if it is accurate. Keep that line first. Only the project owner (`@aunysillyme`) may leave it unchecked on Stack.
 
 ## What did you contribute?
 

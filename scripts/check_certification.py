@@ -8,6 +8,8 @@ import subprocess
 import sys
 
 
+# @aunysillyme on GitHub. Other organization members are separate accounts.
+STACK_OWNER_ID = 126729345
 STATEMENT = "I certify under Stack Contributor Certification v1 that I may submit this contribution under the applicable repository licenses."
 QUERY = """
 query($owner: String!, $name: String!, $number: Int!) {
@@ -30,9 +32,16 @@ def check(pr, author_id, head):
     author = {"__typename": "User", "databaseId": int(author_id)}
     if pr["author"] != author:
         raise ValueError("The certification requires the submitting GitHub user account.")
+    exempt = (os.environ.get("GITHUB_REPOSITORY", "").lower() == "aunysillyme-dev/stack"
+              and author["databaseId"] == STACK_OWNER_ID)
     editor = pr["editor"]
     if editor != author and (editor is not None or pr["lastEditedAt"] is not None):
+        if exempt:
+            raise ValueError("The owner must personally review and update the edited description.")
         raise ValueError("The submitter must personally review the description, then clear and recheck the first-line box if accurate.")
+    if exempt:
+        print("Stack owner verified. No certification checkbox is required.")
+        return
     lines = pr["body"].split("\n", 1)
     if lines[0].removesuffix("\r") not in (
         "- [x] " + STATEMENT, "- [X] " + STATEMENT
@@ -58,4 +67,4 @@ if __name__ == "__main__":
         main()
     except (ValueError, TypeError, KeyError, OSError, subprocess.SubprocessError) as error:
         sys.exit(f"Certification check failed: {error}")
-    print("Certification format and PR account metadata passed. Maintainer rights review is required.")
+    print("PR account and certification checks passed. Maintainer rights review is required.")
