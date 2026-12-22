@@ -62,13 +62,18 @@ class CertificationTests(unittest.TestCase):
         with patch.dict(os.environ, env), patch("subprocess.check_output") as api:
             api.return_value = json.dumps({"data": {"repository": {"pullRequest": blank}}}).encode()
             certification.main()
-            with patch.dict(os.environ, GITHUB_REPOSITORY="someone/stack"), self.assertRaises(ValueError):
+            with patch.dict(os.environ, GITHUB_REPOSITORY="someone/stack"), self.assertRaisesRegex(ValueError, "first line"):
                 certification.main()
-            for changes in ({"headRefOid": "old"}, {"author": self.author},
-                            {"author": {"__typename": "Bot"}}, {"editor": self.author}):
+            for changes, message in (
+                ({"headRefOid": "old"}, "current head"),
+                ({"author": self.author}, "submitting GitHub user"),
+                ({"author": {"__typename": "Bot"}}, "submitting GitHub user"),
+                ({"editor": self.author}, "owner must personally review"),
+                ({"editor": None, "lastEditedAt": "date"}, "owner must personally review"),
+            ):
                 pr = {**blank, **changes}
                 api.return_value = json.dumps({"data": {"repository": {"pullRequest": pr}}}).encode()
-                with self.subTest(changes=changes), self.assertRaises(ValueError):
+                with self.subTest(changes=changes), self.assertRaisesRegex(ValueError, message):
                     certification.main()
 
     def test_owner_edit_does_not_exempt_another_author(self):
