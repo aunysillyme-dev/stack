@@ -1,0 +1,39 @@
+{
+  "author": "05time",
+  "credits": [
+    {
+      "handle": "05time",
+      "contribution": "Wrote a keyboard-only focus check for shared public design previews, following the open Design Stack proposal for a keyboard pass after light and dark screenshots."
+    }
+  ],
+  "title": "Check keyboard focus on a shared public preview",
+  "purpose": "Help a designer or reviewer confirm that every control on a public, credential-free design preview shows a visible focus indicator when reached with the keyboard. Light and dark screenshots taken before any keyboard interaction can miss a control that still receives focus but gives no visible sign of it.",
+  "reviewed": "2026-12-24",
+  "inputs": [
+    "The URL of a public preview that opens without signing in and contains no private or client data.",
+    "The FED Pulse focus indicator playground, used as a practice page with a known failing state and a known passing state.",
+    "A desktop browser with a keyboard, set to one desktop width and one narrow width."
+  ],
+  "tools": [
+    {
+      "name": "Google Chrome",
+      "url": "https://www.google.com/chrome/",
+      "access": "Free desktop browser. No account is needed to open a public page and move focus with the Tab key."
+    },
+    {
+      "name": "FED Pulse focus indicator playground",
+      "url": "https://fedpklfer.com/demo/a11-focus-playground.html",
+      "access": "Public practice page that opens without signing in."
+    }
+  ],
+  "steps": [
+    "Open the focus indicator playground in the browser and leave the selector on :focus-visible.",
+    "Choose Removed (broken), then press Tab until focus reaches A button. Note whether the focused button shows an outline.",
+    "Choose Solid 2px + offset, then press Tab until focus reaches A button again. Note whether the same button now shows a visible outline.",
+    "Repeat both practice passes at a desktop width and at a narrow width.",
+    "Open the public preview at a desktop width and, starting from the top of the page, press Tab through the primary path. At each stop, note which control has focus and whether a focus indicator is visible.",
+    "Repeat the preview pass at a narrow width. When focus lands on the primary control, take a screenshot and record the viewport width and the sequence of focused controls."
+  ],
+  "output": "A short record of the practice-page results, plus screenshots of the public preview taken after focus lands on the primary control, each labelled with its viewport width and focus path, and a note of any control that received focus without a visible indicator.",
+  "verification": "On the practice page, A button receives keyboard focus but shows no outline in Removed (broken), which fails the check, and shows a blue outline in Solid 2px + offset, which passes it, at both desktop and narrow widths. On the public preview, the pass succeeds only when every control reached on the primary path shows a visible focus indicator. A control that receives focus with no visible indicator fails, even if earlier screenshots looked fine."
+}

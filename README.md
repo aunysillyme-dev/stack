@@ -155,4 +155,5 @@ For agents: start with [AGENTS.md](AGENTS.md) and [llms.txt](llms.txt).
 
 - [@aunysillyme](https://github.com/aunysillyme): Curated the [Video tools and workflows](02-video-stack/canonical.json), including the production pipeline and creative techniques.
 - [@aunysillyme](https://github.com/aunysillyme): Curated the [Design tools and workflows](01-design-stack/canonical.json) and the [design resource inventory](01-design-stack/inventory.json).
+- [@05time](https://github.com/05time): Wrote a keyboard\-only focus check for shared public design previews, following the open Design Stack proposal for a keyboard pass after light and dark screenshots\. ([workflow](01-design-stack/community/05time/keyboard-focus-check-public-previews.json)).
 <!-- credits:end -->
